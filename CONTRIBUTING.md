@@ -4,4 +4,4 @@ Use a fresh identifier in suite.py. State whether the example is synthetic or ad
 
 For a repair, include a previous version whose starter passes. Keep the theorem unchanged. Prefer dependency changes that require reasoning beyond omega. Explain which real maintenance change motivated the task.
 
-Keep v1 results reproducible. For a changed task set, version the suite, update the expected counts and provide fresh submissions and results separately. Do not label old scores as results on a new dataset. Run the audit, unit tests, baseline and replay commands in the README before proposing changes. Report checker limits separately from proof refusals.
+Keep v1 results reproducible. For a changed task set, version the suite, update the expected counts and provide fresh submissions and results separately. Do not label old scores as results on a new dataset. Run the audit, unit tests, baseline and replay commands in PILOT.md before proposing changes. Report checker limits separately from proof refusals.

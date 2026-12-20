@@ -1,60 +1,52 @@
 # ProofBench
 
-Can a coding agent repair a proof while the theorem stays fixed?
+**Can a coding agent fix a proof after the verifier tells it what went wrong?**
 
-**Study 2** compares three models on [100 upstream proof tasks](study/README.md). Read the [findings](study/REPORT.md), [leaderboard](study/leaderboard.md) or [paired results](study/paired.csv). Run `python3 -m study.replay` after setup to verify all 900 study outcomes.
+ProofBench gives each model the same 100 missing proof expressions from [Rattle](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56). The theorem stays fixed. AnTT checks every answer, then the model gets one chance to repair each failure.
 
-## Original pilot
+[Read the study](study/REPORT.md) · [Inspect the scores](study/leaderboard.md) · [Download the data](study/paired.csv) · [Evaluate your agent](study/README.md#evaluate-another-agent)
 
-ProofBench checks single-expression submissions with **AnTT**, the proof assistant shipped with [Rattle](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56). Every task has a checked reference answer and a rejected control. For repairs we also check the old proof against the old dependency.
+![Proofs accepted out of 100. GPT-6.3 Astra improved from 96 to 98, GPT-6.2 Sol from 90 to 99, and GPT-5.6 Luna from 26 to 35.](study/results.svg)
 
-**35 tasks · 80 control checks · Python standard library · Apache-2.0**
+All three models missed the same four list membership proofs on their first attempt. After one retry, **every task had at least one accepted answer**. [Compare the four tasks](study/REPORT.md#four-shared-failures).
 
-[Read the pilot](REPORT.md) · [Agent results](runs/leaderboard.md) · [Tactic baseline](baseline/leaderboard.md) · [Contribute](CONTRIBUTING.md)
+## When the proof is already there
 
-## Try it
+On [List-285](study/astra/patch.json), the model tried several alternatives inside `first_of`. AnTT rejected the tactic call. Keeping only the first alternative produced a proof that checked.
 
-You need Python 3.10+, Git, rustup, Rust 1.99.1 and a native C toolchain. Tested on Apple Silicon macOS with Python 3.15. The scripts assume a POSIX shell. From this directory run
+```text
+subst (λ r. Mem a r) (take-append-drop n l) ((mem-append_left (drop n l) m))
+```
+
+That proof says an item in a list's prefix belongs to the full list. We tried the same edit on every rejected answer with a single recognizable `first_of` call. **7 of 11 passed without another model call.** This follow-up experiment is separate from the scores above. [Inspect all 11 edits](study/diagnostic.json).
+
+## Reproduce the results
+
+You can replay the archived answers without a model account or API key. Start with Python 3.10+, Git, rustup, a native C toolchain and a POSIX shell. We tested on Apple Silicon macOS.
 
 ```sh
+git clone https://github.com/archit15singh/proofbench.git
+cd proofbench
 rustup toolchain install 1.99.1 --profile minimal
 ./bootstrap.sh
-./verify.sh
+python3 -m study.replay
+python3 -m study.diagnose
 ```
 
-Bootstrap fetches a pinned, shallow Rattle checkout in ../rattle if absent. Set RATTLE to an absolute checkout path to change it. Existing checkouts must already be at the pin with a clean antt directory. The script builds only the locked AnTT CLI, puts it under .work and removes its scratch build. ANTT can point to another trusted local build. Different builds can produce different binary hashes. Use pilot to rescore the included answers locally before using replay.
+The setup script fetches a pinned Rattle checkout into `../rattle` and builds AnTT locally. Set `RATTLE` to an absolute path to choose a different checkout location.
 
-verify.sh runs the tests, reference and negative controls, agent rescoring, baseline and strict local replay. It then compares all 255 results to the archived evidence across builds, allowing different binary hashes, wall times and logs. For just the 80 controls, use `python3 bench.py audit`.
+A successful replay prints `900 outcomes and both result tables matched`. That covers 100 reference proofs, 200 negative controls and 600 model verdicts across two rounds. The diagnostic command checks the 11 follow-up edits.
 
-## Submit answers
+## What the scores measure
 
-```sh
-python3 bench.py export .work/tasks.json
-python3 bench.py score submissions/b-first.json .work/score.json
-python3 bench.py replay .work/score.json
-```
+The benchmark tests individual AnTT proof expressions. Each task starts with earlier declarations restored, so one error cannot cascade through the file. The study covers natural numbers, integers, finite indices and lists. It does not establish that a model can maintain a whole Rattle repository.
 
-Export contains the current source, starter, category and previous version if applicable. Return one JSON object with exactly one key per task. Use null for skipped items. Each answer replaces HOLE with a single AnTT expression of at most 512 characters. See [the filter](judge.py) for the permitted alphabet. Task authors control imports, definitions, signatures, binding patterns, native extensions and project configuration. A candidate has no file-edit API. For example the answer for fill-size is `ap suc (law i v)`.
+Each model ran once. **164 of 212 accepted first answers matched the public upstream proof text exactly.** We cannot tell from the matches alone how the models arrived at those answers. See the [protocol](study/PROTOCOL.md) and [limitations](study/REPORT.md#methods-and-deviations) before comparing models.
 
-## Connect a local agent
+## Work with ProofBench
 
-```sh
-python3 agent.py --retry .work/demo python3 "$PWD/baseline.py"
-python3 bench.py replay .work/demo/round-1.json .work/demo/round-2.json
-```
+- [Run your own model](study/README.md#evaluate-another-agent) on the frozen tasks and score its repairs.
+- [Explore the original 35-task pilot](PILOT.md) for dependency changes, counterexamples and a local agent adapter.
+- [Contribute a task](CONTRIBUTING.md) with a checked solution and a failing control.
 
-Supply a **new** output folder and a trusted executable with absolute script paths. The executable reads one JSON object on stdin with instruction and tasks, then prints the answer object on stdout. With --retry the second call receives only refused, invalid or skipped tasks, including the earlier answer and diagnostics. The runner retains accepted answers, rescoring the complete submission. Default adapter timeout is 300 seconds per batch. The example uses two deterministic tactics and needs no model account. Model choice, credentials and any inference charges belong to the adapter. Never put secrets in submissions or logs.
-
-## Scoring and trust
-
-Each pass earns one point out of 35. Null, invalid, refused, timeout and unknown receive zero and retain distinct labels. A checker invocation failure stops scoring. The judge uses a new directory for each task, no cache, no holes, a 20-second wall timeout, three parallel jobs and one checker thread per job. Acceptance requires exit 0 and a summary with zero holes and zero rejections. The native nat extension is trusted. Logs are capped at 1,600 characters. Replay checks the suite, binary digest, flags, pin, task set, generated source hashes, process codes and verdicts. Timing and diagnostic text may vary. Reports are local records without signatures.
-
-AnTT checks mathematical propositions. The pilot does not compile .rt files, check MIR, verify executable behavior, or test arbitrary repository edits. A witness proves a contract permits an outcome. An implementation may never produce it. The small public tasks can be memorized. Run trusted adapters and submissions only. A temporary working directory does not restrict filesystem or network access. Use separate infrastructure for untrusted workloads.
-
-## Files
-
-- [suite.py](suite.py) defines the tasks and origin pin.
-- [reference.json](reference.json) contains known solutions.
-- [judge.py](judge.py) runs AnTT. [bench.py](bench.py) audits, scores and replays.
-- [agent.py](agent.py) and [baseline.py](baseline.py) implement the adapter protocol.
-- [NOTICE](NOTICE) lists adapted material. [LICENSE](LICENSE) covers this distribution.
+Created by [Archit Singh](https://github.com/archit15singh) · [Apache 2.0](LICENSE) · [Source credits](NOTICE)
