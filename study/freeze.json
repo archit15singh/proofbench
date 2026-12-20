@@ -1,0 +1,815 @@
+{
+  "pin": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "files": {
+    "Nat.txt": "49fa36d8acd35b394f9f703da5018b0c15d106ea2501b83f0e749e9b984a9eed",
+    "Int.txt": "b63e33ce8cccbedeecee1d66808481c12166f6f631efefe294a3ee44ba6eb2b6",
+    "Fin.txt": "ec849d24c1c3b0beb6131a483adeafbed55419cf3bcaaa302c7c5c25aca1c5de",
+    "List.txt": "cd65e92782f1af3d80d27b14a7488c05f42a84b4e25a09d3c792849283129ac7",
+    "guide.md": "3cad4a4e3028c15c968f03001f8e7f56872567e6e8745e8a8f4b1080ffe021ee",
+    "PROTOCOL.md": "9dd1d66e3ed147044ac912168b4706e7d0f4b0d560935a4a4489e99250355d23",
+    "PROMPT.md": "07e4f72a7bb20084d02065585ace272d5e83669a1b7bbc5119a4419469657129",
+    "RETRY.md": "ed8fa410c889739a5150a307f97b3a521f99dbfc7d9b3d4504ebbc70e0a0e50a"
+  },
+  "tasks": {
+    "Nat-88": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add_comm",
+      "start": 90,
+      "end": 90,
+      "template": "63bf043298081259e6eabc7a50241b1e73cdef9b7ffefb1be531ae1bd4d7b655",
+      "answer": "f76aa8e962ec0bd0ee226af6038d673797cbd8e716789ed76bef9dc23c9e42ab"
+    },
+    "Nat-93": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add_left_comm",
+      "start": 94,
+      "end": 94,
+      "template": "1ecebd02a40e09a38385c88fb2c09c477f58fd5a253f43fb747e2ec724451f92",
+      "answer": "d935a5caa53ddc97c0aa704703083fbe17edc8fa2929f3bab1ef75474f598d2e"
+    },
+    "Nat-102": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "suc-mul",
+      "start": 104,
+      "end": 107,
+      "template": "144830a31257af407436496ddd770fe63b829d151ddcb3f7e59b84937498f24c",
+      "answer": "597617fb7c8656f17718d1ebcaf3c2f63b3a4208358a0e6287d60c4489ff6ea4"
+    },
+    "Nat-110": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "mul_comm",
+      "start": 112,
+      "end": 112,
+      "template": "96faaa6590940959c6306b0a8b66d899a052df95046b529df18c3127967c0d8a",
+      "answer": "e50af0836080b142702e98e2667af4e70eddade9c629506bfb62b9285d486768"
+    },
+    "Nat-122": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "mul-add",
+      "start": 124,
+      "end": 124,
+      "template": "7b6072f892b71e7ff8584c14084a1e7a1745c40a1322ab876c00984e9c087488",
+      "answer": "8037d3f68cc12f26f2fc374e8dba26bd5800191323f404ff07ac1016e1abb2de"
+    },
+    "Nat-127": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add-mul",
+      "start": 128,
+      "end": 132,
+      "template": "d0295abbece2a9db12fade9634657136885490596e78639da438b4119a15e4af",
+      "answer": "e4ceef78eef9f5ed523baa17ae7e38909da887ed6e6aecf448ee894aebb30439"
+    },
+    "Nat-135": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "mul_assoc",
+      "start": 137,
+      "end": 137,
+      "template": "acde1ac5a59f55067a3d4bf0762073240fc09aed1e41cf09c2e41729b7680131",
+      "answer": "da97fe24715df7f21d8f8191cbd82f34566e781ef448f6e6d58dc1ebeb6de150"
+    },
+    "Nat-140": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "two-mul",
+      "start": 141,
+      "end": 141,
+      "template": "31072648f227f6019b2cc428f5323e975333cfd08574323526052bf7405baa09",
+      "answer": "1c05afd02bcef9a6d3abec810d806c089f5b6851c84d19e562aaec61316bccd3"
+    },
+    "Nat-145": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "mul_left_comm",
+      "start": 146,
+      "end": 146,
+      "template": "0bdcf30c13450e47a73b22cc955f443fe406eb7ee3eb8246fa51143874fd96fe",
+      "answer": "a437d4e7d1fe07f146be5c75af70d279ba990832f205677296008adb1157fc07"
+    },
+    "Nat-148": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "mul_right_comm",
+      "start": 149,
+      "end": 150,
+      "template": "d427f876c4bff6fc1c709be13c73276cff1ccb6c4d5f290a25228f8cb2d77b62",
+      "answer": "a4139239ac61f3020a3d4c14d5c2d8f8c656a447f97aeffed34d9f329b8e109e"
+    },
+    "Nat-152": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "three-mul",
+      "start": 154,
+      "end": 154,
+      "template": "d61c8011abc81b0a416df9fc3d35261553de0adecc6a1abfe50b50f618ace4f0",
+      "answer": "570406c0ec4251695e70562ac7784310122392f7de357561f8c7b1213f66ca3c"
+    },
+    "Nat-183": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "ℕ_discrete",
+      "start": 188,
+      "end": 188,
+      "template": "188aab15344cfc85be19073ebe3a09b340be5c6b9b1dee090f7eea98f352ec3b",
+      "answer": "9c26e543d3b092655a686fffb26b7ce845e8f7b57d16962460e373057d2cb512"
+    },
+    "Nat-231": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "suc-le-suc_iff",
+      "start": 232,
+      "end": 232,
+      "template": "8d0170baec8230ed94040e248e7cf70a6f4aa4c276fe37081ac6cdb87c9d6247",
+      "answer": "3c94a8eeb84613e20eed9e1ffb2ed3c0fb40cbc795130804ae954fa5bca3b73c"
+    },
+    "Nat-235": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "le_prop",
+      "start": 237,
+      "end": 237,
+      "template": "8144a751c2fb3950e6b73db72ea2b48eb5633e0703608215c3c1df83c1d61ec5",
+      "answer": "9ab406c59d6f0ab179e27ebf27aefe0b173dede2ea49c939912d925439afcdbd"
+    },
+    "Nat-239": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "Fin-val_path",
+      "start": 240,
+      "end": 240,
+      "template": "28f079c88ddf1dfcabac6c11a36c67cd1b6cd8207390b97251b50e0970dfec62",
+      "answer": "1f870701c45d97aa28395f92c3101df76a4678906700b5b9dc10c9d0b7317572"
+    },
+    "Nat-259": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "le_of_eq",
+      "start": 262,
+      "end": 262,
+      "template": "3d229b6c5114acad8fc5cc0db20b085d8006a5614b64826a0c13331ee70a5f74",
+      "answer": "a08456d8ec96b7af462229a0242164d9cdb79ebc96bb99af3302ee8d6c2ca9d4"
+    },
+    "Nat-341": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "lt_of_not-le",
+      "start": 344,
+      "end": 345,
+      "template": "57c3e9f609e40f3d23a8ec3d679864a8be012cb572b0275acb663df7baf0c7f0",
+      "answer": "e9899bdfdb4e1e3709486cf7759cd0910a1424d98853be1fd6b85b3fe40227c0"
+    },
+    "Nat-364": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "le_intro",
+      "start": 365,
+      "end": 365,
+      "template": "d495a9b021de9b04c9d78aa1365a2bc48e8e36590314f12f90241b5b6e0f232e",
+      "answer": "d7b94b1c5f640ac4690511f9eac66b3fc91c211c1597a2a5f555520444097e92"
+    },
+    "Nat-367": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "le_dest",
+      "start": 369,
+      "end": 369,
+      "template": "030bf9b8d484fa63dee1246e300ea07e3ad298d64e1f1075bc6a05fef1227d99",
+      "answer": "68dd263526e31ebef1b68c2bf6cc2a5ab8f5d85428898278b87af1f99a7e6b64"
+    },
+    "Nat-389": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add_right_comm",
+      "start": 390,
+      "end": 390,
+      "template": "38dadf721c2ce64eafae667b9865296394c8873ed731614a60f631a1cd65ad78",
+      "answer": "c86a20724c0012275b8ad831f19332b60b2026ee56ac87acbf87a93ce5ebdbfa"
+    },
+    "Nat-395": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add_right_cancel",
+      "start": 397,
+      "end": 397,
+      "template": "4bbee97c540bb9be11c6418986000f1f56fdcb627cad4b5df0ceefa030466e6b",
+      "answer": "c6fd704e80d07cc741dbd4b85841cf1ca3a69e726384ca2123752f0921a2bb98"
+    },
+    "Nat-399": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add_left_cancel",
+      "start": 400,
+      "end": 400,
+      "template": "99d6d0068d596796a0cadcb148d60b1696b0e50fafd581dc992525be06c818f3",
+      "answer": "2d34508c73c5cb348f00f9d2b661593ec8634b7bbfebb40d0b5a3683fbf3ff6a"
+    },
+    "Nat-408": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "eq_of_mul-eq-mul_left",
+      "start": 413,
+      "end": 414,
+      "template": "508e3c9a12065837389ae989a67b7ca7121fe839157bc6ffa03a2d4503745a61",
+      "answer": "dfb1f3459a7c584806747c1453990b055556f570958f63e3f36da5207fd0705f"
+    },
+    "Nat-416": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "eq_of_mul-eq-mul_right",
+      "start": 417,
+      "end": 417,
+      "template": "6bdce8f8f79033ec1a62edddf9b8acefd951910398b567fd2d007e15fabae3ed",
+      "answer": "682e545039d6b60574d591be95080d81e91b1f62238a4e26e14a37d218facc98"
+    },
+    "Nat-442": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "sub-lt_left_of_lt-add",
+      "start": 445,
+      "end": 448,
+      "template": "7bde37cade9cf2cf032f30eae2690a13a0355a3e364bda922412ebe40272cde2",
+      "answer": "174bdaf5e9b61365725fc371f6b97d4e3c5acf00981e2f838aea5d1051a0b7e9"
+    },
+    "Nat-451": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "sub_self",
+      "start": 453,
+      "end": 453,
+      "template": "700f480751e56c4006efc134e2518cc906a4998f324932aa242bb8ce916c1d39",
+      "answer": "408ecbde0f17733e6bb1ad08e27ec7db449165f469fdcf5715e60fceeae89d40"
+    },
+    "Nat-460": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add-sub_cancel",
+      "start": 462,
+      "end": 462,
+      "template": "ce339fd1bcf945598126a5232a7e34a021f55e0b7da95226917ae56b0cfebe28",
+      "answer": "13b6e26284e99105de723da7aea8f200d77a9458970c9847328744d340b2ad95"
+    },
+    "Nat-464": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add-sub_cancel_left",
+      "start": 465,
+      "end": 465,
+      "template": "172d3dd2c11b15c16956cd61b75489d8fe2f5d8159b77431ce1e81cb6388c4e1",
+      "answer": "6ea73f8dba2f72ccaa247a7eabf12ac8eccd0ed8975f93267310ac346fca9cb4"
+    },
+    "Nat-468": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "sub-eq-zero_of_le",
+      "start": 470,
+      "end": 470,
+      "template": "58c2f05571675022d64edf41b181aad2a87edf6b4729a066c8e2db05dd4bb927",
+      "answer": "e3639d3161b88f2135a891a65465c904f7ee2c1e0febee58978337834a7eb13b"
+    },
+    "Nat-472": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "le_of_sub-eq-zero",
+      "start": 475,
+      "end": 476,
+      "template": "cfd4fc6590d309209958a9a611dc3f0e837ab56f40d83031572f6fe94585a815",
+      "answer": "5c02e3ffad9eac17ad511629f9461c9ad7aee990afc3ff9264169bd9e0e1c8f5"
+    },
+    "Nat-478": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "sub-eq-zero_iff_le",
+      "start": 479,
+      "end": 479,
+      "template": "127d50f774cba72e893aebcfb6c9c5316255b9ae6332ca7d7a0bbd9efc67d85a",
+      "answer": "64c0bd70b50aff725f2de948e9a06293f93896d0862ece99fcc9c240cda569f5"
+    },
+    "Nat-493": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add-sub_of_le",
+      "start": 494,
+      "end": 494,
+      "template": "5aa99ccc37ef7f7f4dccbeede0425efac458c49454b8e904676aa0ca72669434",
+      "answer": "599c4a79780cc495a09bcd9a046cc835ca807007b4fd9bf12c6031e7b682c745"
+    },
+    "Nat-503": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "sub_right_comm",
+      "start": 504,
+      "end": 504,
+      "template": "28f57c2c86a97520fc33a0f3cae933bd78779b33b51cc53c1297dabb936a00fa",
+      "answer": "df243540c898fa903f70aafb4e8ac66bd63db3cc57128a0f9472355f7780a60b"
+    },
+    "Nat-506": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "add-sub_assoc",
+      "start": 508,
+      "end": 509,
+      "template": "2da1306e0ed9b0735511e60fe863fc04d2f0d114c2c8077799daecd915fa6d92",
+      "answer": "a66927492ebff80fe1270aa59139b4c6e8b9456a724264e4d9f21c9e33b6dd9b"
+    },
+    "Nat-511": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "eq-sub_of_add-eq",
+      "start": 512,
+      "end": 512,
+      "template": "d84bfe595ba6bfa8f0e7b7b7a33056ff0dd097aec964bf4665875c6330bd84a1",
+      "answer": "6bc603fde51db5f1163e4cef0b9a0b0e8db2211594f46e0d5eec3809c55a41b2"
+    },
+    "Nat-514": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "sub-pos_iff_lt",
+      "start": 519,
+      "end": 522,
+      "template": "e06befcdff1b2c383a90e2986296c8c72f8d0fe02982750838eae80c614bf066",
+      "answer": "69435942086f736400219148ce681209066874d805951e3f35809803b2cbee28"
+    },
+    "Nat-534": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "pow-add",
+      "start": 536,
+      "end": 536,
+      "template": "a11b9864f2029af1f569d42c7327bb0c498836fcfa0aecfe6e4701c8cdbfc86c",
+      "answer": "f1cfb350d37c917bb06c1830bb1e08bb045388a4a5a901b72538a1c70e3d769c"
+    },
+    "Nat-539": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "two-pow-succ",
+      "start": 540,
+      "end": 540,
+      "template": "1d178538ae20905dc29b2afc792b06a636555d5e27f63bbbae3e41ed60dfcabc",
+      "answer": "716839a39189b2b911176f822f5f205ae62875dc6f80064d93526e1d914467bc"
+    },
+    "Nat-570": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "le-add_left",
+      "start": 572,
+      "end": 572,
+      "template": "e08b52d8e07c63998264575741ff73090726217749bd6b72252d4109daf67127",
+      "answer": "fc4642655d31a886a6f4caa0446e6233e24c128b6d1b5f0fe9f7070aef2d5765"
+    },
+    "Nat-574": {
+      "path": "antt/lib/src/Nat.antt",
+      "law": "lt_trans",
+      "start": 575,
+      "end": 575,
+      "template": "b31e74217380989a90f34002ae849a8b964043ee7160a9f9eb1ffb9294769969",
+      "answer": "61d898a72f0e7a84b060c60cf4b92a1d11e6994619046073583e3c2aecdbc02b"
+    },
+    "Int-78": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "suc_ℤ-+ℤ",
+      "start": 82,
+      "end": 83,
+      "template": "c39b87f450903819ae2ca444ea9de8bdbae7cf597939fba3cfa1e3bcb8c533d5",
+      "answer": "02cf0c87c09bc5dc3bd68ac90d482d9f17fba4662327caaf04d6dc0dbcb9d934"
+    },
+    "Int-85": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "pred_ℤ-+ℤ",
+      "start": 90,
+      "end": 90,
+      "template": "529173ac2b6cf2d1f8f329f382bdb88a7522c5828a7a95b29dd6832bdb307105",
+      "answer": "929c92a889314ddd6a798f5ec67658c226419f068913944e426c4ce78ead1d44"
+    },
+    "Int-93": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "+ℤ_idl",
+      "start": 97,
+      "end": 97,
+      "template": "1f4cfd14bf16977947dbf2d6da5e9c1ed5945d80cf3ae854471460c8b29a7376",
+      "answer": "8bf10461b02aa025738d5be5599dce3b4dea47a99195ecd2cff99ca053ffd883"
+    },
+    "Int-99": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "+ℤ_assoc",
+      "start": 103,
+      "end": 104,
+      "template": "df18a5dcd5d60ce22b575f58b9548d2b421d0ef588b2929bda7813485354d1ea",
+      "answer": "8e825f356d597cca4bc29346e1c892cc02e1c3e865ec6af4db65c81afed66f5c"
+    },
+    "Int-106": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "pos_suc+negsuc",
+      "start": 108,
+      "end": 111,
+      "template": "09e47128f98dacdf99e7ada4d4e618ee8a00af8d229679f91973883215dc6b74",
+      "answer": "4be30a6728cff514e10de59da7e44d941299a3ede188fb4d448bf2edb9acecda"
+    },
+    "Int-113": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "negsuc+pos_suc",
+      "start": 115,
+      "end": 118,
+      "template": "9b2022a6b67d141dc19cd3a7655cd23bfdebfbc1607e8acfb796ea9d4afa49c9",
+      "answer": "2244458935c6512f262faa47efb0a72b4a91a704eb6e41e21f446ffcdbd08033"
+    },
+    "Int-130": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "+ℤ_comm",
+      "start": 134,
+      "end": 134,
+      "template": "9a64e0bac98c377bd2054b76ea83a161ed9c2096657575583ebeffab93c3fc45",
+      "answer": "f3abed3c522a2b502cc5f8f1dddd14a887f89f96ebfd6a10d5cec6d03f30fd42"
+    },
+    "Int-180": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "neg_ℤ-+ℤ",
+      "start": 186,
+      "end": 186,
+      "template": "b26f1270f4ff0b8da91682b150aa48a6e3de1506132a1ea9a081b8936bfb3ee7",
+      "answer": "4c9032a4fa76f0f64981f6b74d999a00e727d91121a45be2c6e10ab53b98209a"
+    },
+    "Int-189": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "+ℤ-neg_ℤ_cancel",
+      "start": 190,
+      "end": 190,
+      "template": "d8911349829dbf2e0166e6d20414dcc442298ae163f90230a7c21323037006ff",
+      "answer": "4fd49ac95139922c4618f227672a39ee2c394c48ba5477ab1651a304d4dee390"
+    },
+    "Int-192": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "-ℤ-+ℤ_cancel",
+      "start": 193,
+      "end": 193,
+      "template": "4e8017cc15f56f736236a3d24edd409d8a15c05891b789b1d09d8b2717e795f3",
+      "answer": "191a62562dc12f7b23f8e8de3ec9f488a8db8689f5b05037c352ca62160347cd"
+    },
+    "Int-226": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "*ℤ-negsuc",
+      "start": 228,
+      "end": 228,
+      "template": "b7a0fe9c199922775bd118a3cdd291e8868ec243213571bfdc54373fa6f24d91",
+      "answer": "03d11ad4f109d186ac71c1f3137ad10d6d865bb47dd9cdaab1b98900b7adf22f"
+    },
+    "Int-231": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "pos-*ℤ-pos",
+      "start": 233,
+      "end": 233,
+      "template": "cf5d684d6ee37c914e17bbc3eb0e92d15c614ccc83eee502ed83a24e04aee4a3",
+      "answer": "5954e59eb31d2f57866149a0edb6506a12095f941f52813cb6b37fb64db602ee"
+    },
+    "Int-236": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "pos-*ℤ-negsuc",
+      "start": 237,
+      "end": 237,
+      "template": "18c9bd0ef79d6bff42ecc1e325ba1f46c4815872b1b51ee5e57b00e153cb2a5e",
+      "answer": "a051a4877fa24acbdefd8e0c0676cec9e54aeea3379055ebc21b0e90c9b28b00"
+    },
+    "Int-266": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "pred_ℤ-*ℤ",
+      "start": 267,
+      "end": 269,
+      "template": "1303f2f0fba2df2a71033de8a38a4cf13bde470b4649843a0f9aba52834dc3f9",
+      "answer": "a2a6dfb57e75494741bc47771d8280e68e6ec8407b0618776a222ea352b78d55"
+    },
+    "Int-272": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "*ℤ_comm",
+      "start": 277,
+      "end": 277,
+      "template": "f86b227684a000d9da9b79d78eb3b573d9b06528b19151f7c3456df0970ac85b",
+      "answer": "790e6a1e161b4b21971fc3544339ade0a0a51d317f27a27372b92fbd13db9885"
+    },
+    "Int-280": {
+      "path": "antt/lib/src/Int.antt",
+      "law": "negsuc-*ℤ-pos",
+      "start": 281,
+      "end": 284,
+      "template": "3e34bd0cbdbb3b1d37ed470cd3bdfdbe88dd86ce1363595ea866d1323f7f7462",
+      "answer": "4c6e19ac44dfa2282bf893ed6d1eb856486975b709d194f8f75e3d0b27ac91ce"
+    },
+    "Fin-55": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "ext_iff",
+      "start": 56,
+      "end": 56,
+      "template": "87b08d719a9ba5d1d86b02c223f4f7cdbeeb471f8b5f17f9a3bddb90daf31340",
+      "answer": "862cdf5bd0c3ebe85161179ebf9497102dfd66568ea9dda0b231cad6fd998a79"
+    },
+    "Fin-64": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "val-ne_of_ne",
+      "start": 65,
+      "end": 65,
+      "template": "3c4d78a04f769550c4fdc6dc1dbc06aa75ef2f3c21d4ec83082d13b5cd8c6384",
+      "answer": "b942be826270a864ee6d057686044a303216b060680799b82161d93a30fe458d"
+    },
+    "Fin-167": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "cast_refl",
+      "start": 168,
+      "end": 168,
+      "template": "27f506166c393dfcc07e3b61aace101651342f534924ff89351e9dd585aaee6d",
+      "answer": "ec569b0a14c50f8157517c5c8cdb99ea2644b9dfa4ce8215c4200829fdf8435b"
+    },
+    "Fin-211": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "split_lt",
+      "start": 213,
+      "end": 213,
+      "template": "eff6a16238dbfcae22ddca7af170c3d810fbc9057b12801fea47849a1c29724b",
+      "answer": "3d88becb4e9a71c113a0ac52de0e90e261d28c898cea030c4da6141bdbbf78f5"
+    },
+    "Fin-265": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "last_cases_on",
+      "start": 272,
+      "end": 273,
+      "template": "93dcc02022108a3e0292304cb6fa57ef6e34ea34472f7521d5454d33ee811c63",
+      "answer": "01d003ba61a6fe2bd6b78ac598d0fc34d622b96a281a903bd86a87e57f6e804c"
+    },
+    "Fin-275": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "last_cases",
+      "start": 277,
+      "end": 277,
+      "template": "02d888d69b32c84f7bc57395e4188441863733fd866d178c299ecf7fec4454f1",
+      "answer": "c0310a3e7cb9c50131bae9d7db83a13dcae3d971265636d552b1339147953407"
+    },
+    "Fin-281": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "on_eq",
+      "start": 283,
+      "end": 287,
+      "template": "bc4250660a6c607711011ee7ed43bcf101097136c3d12172ffb15a7aa7c3143a",
+      "answer": "0a8261d4b79a35969f059e4587d38cd39bc2069898a72767ed0dd12d8a4c3755"
+    },
+    "Fin-289": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "on_lt",
+      "start": 291,
+      "end": 295,
+      "template": "2e4618b2ccaf9823f4cb26520163403bb9c742384d3a503a9d7fc2fb1fe4e77e",
+      "answer": "e69cabc51675db0d83641979ef49d36d49cb6d087a1d18e7057454e6d75f6ddc"
+    },
+    "Fin-297": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "last_cases-last",
+      "start": 299,
+      "end": 301,
+      "template": "72e5a980679b4907dcfa3bb0b74026a34562639666fea67359afe15b283397a4",
+      "answer": "e74fa0bfe2ef12593ad0bbd4b0e03dcc38b902d92258ff8ad2e88455e7c3a981"
+    },
+    "Fin-303": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "last_cases-cast_succ",
+      "start": 306,
+      "end": 309,
+      "template": "3111ab72d1b9c3ef8fcfdefec55f92e21f4da7e5486051e94882e3a112428fb0",
+      "answer": "3030d20fe7ca3c52676a350b51febd802bdadb6e4c93c286e642c766194ce819"
+    },
+    "Fin-343": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "Fin-one_prop",
+      "start": 344,
+      "end": 344,
+      "template": "8759a69b1cf4ff22e4b661ef544564762e5f5caf3161cdaf3d68653524415c7e",
+      "answer": "0cfe908310bce5b898c66280d66c43b811dc619b25bf1a0f83951bd5f54a3e16"
+    },
+    "Fin-349": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "forall_Fin-one",
+      "start": 350,
+      "end": 350,
+      "template": "31ee9861143844a160536444b9bd6dedce9baa05712497f314281db3858f82ea",
+      "answer": "81b33edc5bb289ca40623cd49e9648e4044f4e002f56a9b97217962628c9196e"
+    },
+    "Fin-368": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "exists_Fin-one",
+      "start": 369,
+      "end": 370,
+      "template": "65d8b10af895defedfa83a9cb76b45ad862532cc1b68e7607266255a867a1219",
+      "answer": "b3647f34b68fdc58ab4179dcd92db9bda6c395f13dace39909a1567ce0c671d6"
+    },
+    "Fin-406": {
+      "path": "antt/lib/src/Fin.antt",
+      "law": "of_nat-val-eq_self",
+      "start": 408,
+      "end": 408,
+      "template": "4a50881fdf1ddb2d0c8545a528f514c2aeeef3f35e84c272eb409f2e6e2dae9d",
+      "answer": "f2b6302198a7ee7b69b02c1c09d8edfe7bfa6e0818178f6711ad7be364e09d39"
+    },
+    "List-65": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "length-append",
+      "start": 67,
+      "end": 67,
+      "template": "11194a2b8b5b3e42b202d9cb44444776901d1ce8c65aab2bec0cadfa8c9f3f01",
+      "answer": "c662a24a9983cc754bd8342028e4bddb6ed2c3db1f9ad8019cd6ede5c4357819"
+    },
+    "List-69": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "length-take",
+      "start": 72,
+      "end": 72,
+      "template": "d8197eef1b19c66530db028c419a99dc5bde5de6a0ec20baa0f84e01135c070f",
+      "answer": "254cf4408ce1ef65b719b0d37c28229a50d39da5d56cba2c99cdcd5868cb4ec2"
+    },
+    "List-74": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "length-take_of_le",
+      "start": 75,
+      "end": 75,
+      "template": "3a3b5a66445bf30ab7769f5eefd514adf238adcf32a91986edf23ddaf76bb879",
+      "answer": "4277a6b2f34a2a97ac9c48aa3eb6343c82f259d53f7c96d4768bef59e376488b"
+    },
+    "List-77": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "length-drop",
+      "start": 80,
+      "end": 80,
+      "template": "a644f6f67680c12876bedadce7537bb1cce3a01bb7de18b4c268b1b5baca7f03",
+      "answer": "4a0c28dd18c4ab0e26a2901cedba91e69dd0be1686a25610d08d8baf49c3393e"
+    },
+    "List-92": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "length-reverse_aux",
+      "start": 94,
+      "end": 97,
+      "template": "012edc16432f37f4c944bf2efa3d844c2dc413857bedc35a2f05cb24fc850874",
+      "answer": "6e659a417362786966154d27f8730cfe795791c6662ddbdad980958ac0f687ea"
+    },
+    "List-99": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "length-reverse",
+      "start": 100,
+      "end": 100,
+      "template": "e9a88e690a7c6e8836b53521e83248698c079ff3f8346d2de3e5f3d05c87762f",
+      "answer": "180f85fd0edcedee16eaa74a382b2b84165fcc914cb17edeaba7361981235c09"
+    },
+    "List-117": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "take_of_length-le",
+      "start": 120,
+      "end": 121,
+      "template": "d3cd0ffd5d1987b5d8a78bc2c9396b0b30bc9047feeb99b767addf3c84f6898c",
+      "answer": "8f0f967f4336d0073eb1f7c97c98e3a2f217c5c5b1f94d6d31578081e276e1e9"
+    },
+    "List-123": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "drop_of_length-le",
+      "start": 126,
+      "end": 126,
+      "template": "f61ebb2bdc73e95ee23b045f5ed2911600f1934484b975645871d108011642db",
+      "answer": "e6c5e9136cf88723ec11f3eeb768795e911f5c34f399d101b5ee4fee59168919"
+    },
+    "List-134": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "take-take",
+      "start": 138,
+      "end": 139,
+      "template": "392cf441f15f2d6ff311ea69da7330f07caa24a7b1431a4978189ca2330c8c0e",
+      "answer": "2a95db4415bc4a956e270f6bf202f66950b1a1e285915449c3e837fe2cf2a94f"
+    },
+    "List-141": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "drop-drop",
+      "start": 144,
+      "end": 144,
+      "template": "f2a7a8bd0d0f7262b73a19b6224ddaaff4e3d4741c5a0ce05bd1967998db6b5d",
+      "answer": "2117dd6cf9718f2fe3cbe2dd99c33ffeb8b559e5695ff1d47fc36a010124867e"
+    },
+    "List-146": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "take-add",
+      "start": 149,
+      "end": 150,
+      "template": "4cb4130b407bbda7824006534975c2a6e158ea93a9eda4a8ef670515cebfa671",
+      "answer": "ed6f2412c33b4c12e169f0f1bbba63937319986f964743a05da0d52103158683"
+    },
+    "List-152": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "drop-take",
+      "start": 156,
+      "end": 157,
+      "template": "093d59288c4f4fadff5a65c77779e97c61ac21b04d73d586920f56e59730b40e",
+      "answer": "ef66624cc1e9aa110e09e5d640bdf141e718aaf0d0ece4afdf3a68b7b3e0512f"
+    },
+    "List-159": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "take-append",
+      "start": 163,
+      "end": 165,
+      "template": "9edeeee6a94bea0846e81517bb093e3fcf8310187a838b449d5aedbfa96b6dc0",
+      "answer": "879593fbd58aa5bed7efb79aca45d6bf2bca4112534e043be2f8a6e41f117825"
+    },
+    "List-167": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "drop-append",
+      "start": 171,
+      "end": 172,
+      "template": "a29f6289d1e8e3e184708a647408d90daa847c1aea6bf06f96adffe062a9494b",
+      "answer": "55c0445f697341d9375477d00b87ebda430070b1e1b4df4753fd6f5dd1e1026b"
+    },
+    "List-174": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "take-append_of_le",
+      "start": 177,
+      "end": 178,
+      "template": "919b8a91e24e55955a450152e3403ce7b7337fda4a9c00912dd94487055f913d",
+      "answer": "a8fdf7d56d1d32ac0866d09b6a850abc9fc28dc4506667a86463343d8344e376"
+    },
+    "List-180": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "drop-append_of_le",
+      "start": 183,
+      "end": 183,
+      "template": "c2a51a523ca0feb25e489770c63988fe27119fe9c3a0ae048942f3295baa98b5",
+      "answer": "4ea2b8e0ceb16a335d3ed25b8be5ed83fd970a78a07484dae4014a40793d7d86"
+    },
+    "List-194": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "take-suc",
+      "start": 198,
+      "end": 198,
+      "template": "443d4f0b2b6352a0c59c9c72b392dcceffc36733ce3439feaa2e4014fc5e0d0e",
+      "answer": "9912247bdeccd72da0d827058f94b61a0919f57a1ee2de9a0ec8a12fd169d1eb"
+    },
+    "List-200": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "drop-eq-get_or-cons",
+      "start": 204,
+      "end": 204,
+      "template": "428e534a7143c78518e4125b4f820ecbdba9f827f83ca25215a620cdd2c181e2",
+      "answer": "562da31db605f14f58fe668a698f36d5ee6b7af8ff7053e6bdd3eb0e3f242035"
+    },
+    "List-219": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_elem?-eq-get_or",
+      "start": 223,
+      "end": 223,
+      "template": "c11e620835315c7c5615c2b15d090a368a8cfcd8b32eea6a03f3bd9513eb5e01",
+      "answer": "8eb9ce6a5627d3f67ec77ed1933e565e05a17d74366d6dda22e8bc9460f186dd"
+    },
+    "List-225": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_elem?-eq-none",
+      "start": 228,
+      "end": 228,
+      "template": "0d44a88d9fdba15ac137b67af4b9bfa9cc5ced8224af11d64fceb5526acf9839",
+      "answer": "5413e2dce50b15547ec971015ec5da17df481c788484dd009c1125bfb41bb69b"
+    },
+    "List-230": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or-append",
+      "start": 234,
+      "end": 234,
+      "template": "acd279f2fa2359706141383784315c29f29b0052dc8908736b06030d368e51f5",
+      "answer": "3f069bae59b9e383ff6659835fe44094a633dd381d90a408f102a5adf0f0d407"
+    },
+    "List-236": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or-append_right",
+      "start": 241,
+      "end": 243,
+      "template": "3c40c467d12926650a448b289315e7b632162f26f70c3474fbf7097c61540b14",
+      "answer": "42a312dc6ae85a448e9dd1327d8f37d7647ff62375e06071d16a3f857b8e6c20"
+    },
+    "List-245": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or-take",
+      "start": 250,
+      "end": 250,
+      "template": "cc5eaad309a2abb6cf4783a9d12b4cd21a23713996553c26ba23e1971043cd3f",
+      "answer": "cf79ff1dca62a598beb0557a7b0822ea012600eb632f34af3f662f97ca84a644"
+    },
+    "List-252": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or-drop",
+      "start": 256,
+      "end": 257,
+      "template": "57843d86ebd9441782f03ed928a24c134d0a6cf97356d61d7b0d6a5c1339a22b",
+      "answer": "9c1e4e249c8fb97c2efc4198effd6ebd1add2183afd13a0db322da80edb82b07"
+    },
+    "List-259": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or-replicate",
+      "start": 263,
+      "end": 263,
+      "template": "058c43562ce6a47cb0ef0092f29a7d34010f2ba12c349e50df3bcd7c0e92993d",
+      "answer": "5d76e0f53dc24f1dd62ecb9cab0d6e790d6751e3c15b8b47a203aef02e2c7a4e"
+    },
+    "List-265": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or-reverse",
+      "start": 269,
+      "end": 271,
+      "template": "5d98ddf2ff9657f201b79f5b5a72b7644687140fe20aec677e7488d599889b55",
+      "answer": "3b458ef928a99f97aa69fe58cc6a199b5545212ef2c7bc692e9b7c60048298b4"
+    },
+    "List-273": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or-mem",
+      "start": 276,
+      "end": 276,
+      "template": "252690d1d0da5682a7bd1e586469e6777bba4dd600b8f32de9f8e57d5cabe39d",
+      "answer": "2e5f209c1da1410b7745c1d763b5f373049f42450f49beef801bf4cbc42badbe"
+    },
+    "List-278": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "get_or_of_mem",
+      "start": 281,
+      "end": 283,
+      "template": "e18e1ac9e5aa137b0db761c9ee1f5f717db5fce6def56e218ade49e56c9bf405",
+      "answer": "fa0ea77d44a075c7288e74f58eac8b5e1da323ded25759ae3bd638f276f5b36f"
+    },
+    "List-285": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "mem_of_mem-take",
+      "start": 286,
+      "end": 286,
+      "template": "245dd01a093892236f658dab4ab5fef3d5f1fb39b6e8d2077d50af8ae7c4cff6",
+      "answer": "946e2affba2d1f66ace2e18a31a217ea318d0056f26e2ff1b29c939728365bbe"
+    },
+    "List-288": {
+      "path": "antt/lib/native/src/List.antt",
+      "law": "mem_of_mem-drop",
+      "start": 289,
+      "end": 289,
+      "template": "25a4e9a46d53be44cefc334018200888c9b262227e7ef4bc27d4df157a5edb04",
+      "answer": "baa1d81a9566e6090421ebaa6b07bdd4d5efd3285bc0960be87c33a5efeab601"
+    }
+  }
+}

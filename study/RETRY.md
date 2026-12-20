@@ -1,0 +1,1 @@
+One repair round. Read feedback.json and your own first.json, plus the original assigned inputs only. Same rules. Repair every listed failure you can. Write patch.json with exactly the keys in feedback.json, including your original answer or null if unresolved. No other files or tools except local file handling. Check JSON coverage, notify parent and stop.
