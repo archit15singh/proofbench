@@ -1,0 +1,6 @@
+{
+  "List-273": "mem-cons_of_mem x (get_or-mem xs d (le_of_suc-le-suc h))",
+  "List-278": "Or.elim ∥∥₁_prop (eq-or-mem_of_mem-cons m) (λ e. ∣ (zero, zero-lt-suc (length xs), sym e) ∣₁) (λ q. ∥∥₁_map (get_or_of_mem xs d q) (λ w. (suc w.0, suc-le-suc w.1, w.2)))",
+  "List-285": "subst (λ r. Mem a r) (take-append-drop n l) (first_of (mem-append_left (drop n l) m, mem-append_left (take n l) (drop n l) m, search mem-append_left))",
+  "List-288": "subst (λ r. Mem a r) (take-append-drop n l) (first_of (mem-append_right (take n l) m, mem-append_right (take n l) (drop n l) m, search mem-append_right))"
+}

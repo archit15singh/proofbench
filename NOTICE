@@ -9,3 +9,55 @@ rattle/examples/chunks/specs/Lib.antt and rattle/examples/chunks/proofs/Halves.a
 Changes include specialization to natural numbers, renamed definitions, shorter
 premises, conversion to single-expression tasks and removal of proof terms.
 The external Rattle checkout has its own NOTICE and antt/NOTICE.md.
+
+Study 2 derives task views at runtime from Rattle's antt/lib/src/Nat.antt,
+Int.antt, Fin.antt and antt/lib/native/src/List.antt. Adaptations remove
+comments, mask selected final clauses, omit child module declarations and
+flatten reference expressions. Some submitted terms match upstream.
+Original copyright and author credits for these sources follow.
+
+antt/lib/native/src/List.antt
+Copyright 2026 Anthropic PBC
+SPDX-License-Identifier: Apache-2.0
+
+antt/lib/src/Fin.antt
+Copyright (c) 2020 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Leonardo de Moura, Mario Carneiro
+Copyright (c) 2016 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Author: Leonardo de Moura, Robert Y. Lewis, Keeley Hoek, Mario Carneiro
+Copyright (c) 2022 Mario Carneiro. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Mario Carneiro, Leonardo de Moura
+Modified by Anthropic, 2026-12-13
+
+antt/lib/src/Int.antt
+Copyright (c) 2016 Jeremy Avigad. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Jeremy Avigad, Leonardo de Moura
+Copyright (c) 2016 Jeremy Avigad. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Jeremy Avigad
+Modified by Anthropic, 2026-12-13
+
+antt/lib/src/Nat.antt
+Copyright (c) 2020 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Leonardo de Moura, Mario Carneiro
+Copyright (c) 2014 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Floris van Doorn, Leonardo de Moura
+Copyright (c) 2014 Floris van Doorn (c) 2016 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Leonardo de Moura, Jeremy Avigad, Mario Carneiro, Floris van Doorn
+Copyright (c) 2016 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Leonardo de Moura, Jeremy Avigad, Mario Carneiro
+Copyright (c) 2016 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Leonardo de Moura
+Copyright (c) 2024 Lean FRO, LLC. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Kim Morrison
+Modified by Anthropic, 2026-12-13

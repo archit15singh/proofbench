@@ -1,0 +1,623 @@
+{
+  "freeze": "4fc68197447fef2cfda629e8b0e526c7c4d33aa2a124395c001e22f929b81d5d",
+  "tool": {
+    "rattle": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+    "binary": "59c8a6c8d6f46bb50d8fde8a657619f7a9a3261ffe7410c1378cd3f3de4caa56",
+    "flags": [
+      "check",
+      "--no-cache",
+      "--no-advice",
+      "-j",
+      "1",
+      "src/Lib.antt"
+    ],
+    "extensions": [
+      "nat"
+    ]
+  },
+  "submission": "f05679666cf33fec9438bad505258eff04c7d2bbf65463226c0bc242f8e7c893",
+  "rows": {
+    "Nat-88": {
+      "source": "3774b1d8fed52004cd976eb07805454373d4237b2dbcb9549590f2cffd0aabb4",
+      "code": 0,
+      "status": "pass",
+      "ms": 73
+    },
+    "Nat-93": {
+      "source": "5490fb02b8963ecf6698af85c762eefe202e1b633a1b8b3b7d043862d529e11c",
+      "code": 0,
+      "status": "pass",
+      "ms": 72
+    },
+    "Nat-102": {
+      "source": "d938f790bdbcd2f976607a2cfcfc2672e52e27daa34422ca753b33d215ae29ad",
+      "code": 0,
+      "status": "pass",
+      "ms": 74
+    },
+    "Nat-110": {
+      "source": "1f4528c6866564dd92c86c3e255f98ee36d2ccc34cf012360b4c33039c64bbd9",
+      "code": 0,
+      "status": "pass",
+      "ms": 73
+    },
+    "Nat-122": {
+      "source": "f365b50e12c3d84b570cb69a163ace6cc42e3f6e402f7dbaaac45f56fdaa0ce1",
+      "code": 0,
+      "status": "pass",
+      "ms": 74
+    },
+    "Nat-127": {
+      "source": "d726e4971883b14478fc16b60b6945d5c9c0d289a0e8c506e4ee22829d7811ec",
+      "code": 0,
+      "status": "pass",
+      "ms": 74
+    },
+    "Nat-135": {
+      "source": "77428c1c6ad95d425bd9173add71fb06c7b786b22dafddddba0f8ef3da3d4be9",
+      "code": 0,
+      "status": "pass",
+      "ms": 75
+    },
+    "Nat-140": {
+      "source": "5c0653da610393460e06fb67eb1f0b6eb03338b96e3e70e40f314f3b4f616670",
+      "code": 0,
+      "status": "pass",
+      "ms": 72
+    },
+    "Nat-145": {
+      "source": "bfdfb7946bdb2959025463803b90e762af00819a920b8f98b4779aa7046e4ebe",
+      "code": 0,
+      "status": "pass",
+      "ms": 76
+    },
+    "Nat-148": {
+      "source": "140433af7decbb5e64ee4794efe2917564a45ac20d5c0fca3affb79dbff65296",
+      "code": 0,
+      "status": "pass",
+      "ms": 76
+    },
+    "Nat-152": {
+      "source": "df4751de9d52c624e43867b54cdb14f63fc3fd953b2008014342a3c76d2f8c18",
+      "code": 0,
+      "status": "pass",
+      "ms": 75
+    },
+    "Nat-183": {
+      "source": "f8e171a9d5ea6a65034071c90fb2b43fabcca1e9ee8591e52f900daeaff504b9",
+      "code": 0,
+      "status": "pass",
+      "ms": 75
+    },
+    "Nat-231": {
+      "source": "76df8438f36e3f028dfcc17f0786ae9577ab2fcd05e2629646976a6444dd27df",
+      "code": 0,
+      "status": "pass",
+      "ms": 82
+    },
+    "Nat-235": {
+      "source": "f564fd0b97994cc09b428ac8a8ce229179a87655a2f23fbd747b86149991e374",
+      "code": 0,
+      "status": "pass",
+      "ms": 82
+    },
+    "Nat-239": {
+      "source": "463e5d55ea26076155f04188a1317b065941f765c6e0a424c544187a1d018ee6",
+      "code": 0,
+      "status": "pass",
+      "ms": 83
+    },
+    "Nat-259": {
+      "source": "8c617e959f08b370c20ae7b582ed8bdf849f81d6254c51dcf8dde9f360170826",
+      "code": 0,
+      "status": "pass",
+      "ms": 85
+    },
+    "Nat-341": {
+      "source": "d28541929ed67a17e7552a598e7cbd1a4d137541709958712b724c3451bd6cdd",
+      "code": 0,
+      "status": "pass",
+      "ms": 89
+    },
+    "Nat-364": {
+      "source": "348a5f48f8315c48f4779547fd6404a67e6fafe0ff76c82b596515799dde636b",
+      "code": 0,
+      "status": "pass",
+      "ms": 87
+    },
+    "Nat-367": {
+      "source": "7d9bbed3cbe467dd000b0d558dd014be027104c98b464c3083e47a206f704693",
+      "code": 0,
+      "status": "pass",
+      "ms": 85
+    },
+    "Nat-389": {
+      "source": "9c77ebc090b0cc938d3fd092f746d1c770c970789b913e7d214f4ede70d5be81",
+      "code": 0,
+      "status": "pass",
+      "ms": 89
+    },
+    "Nat-395": {
+      "source": "5a90c704f5eaec5e1172b8418d919ffb3a6a48b3d3dab3b52caee95626f54d54",
+      "code": 0,
+      "status": "pass",
+      "ms": 90
+    },
+    "Nat-399": {
+      "source": "62603a3464b3ea9e75070033ddc61212fc9839dd32a96eb1caa06e88ef0e82a9",
+      "code": 0,
+      "status": "pass",
+      "ms": 88
+    },
+    "Nat-408": {
+      "source": "50a694aae9214eb465982a6bb112c3b0317ef75b06abdc8139c5ca93c329a124",
+      "code": 0,
+      "status": "pass",
+      "ms": 85
+    },
+    "Nat-416": {
+      "source": "0f4f2fbe409328fc48111484b686f4b8067f6587bed88132f5f7067d888c5d7c",
+      "code": 0,
+      "status": "pass",
+      "ms": 92
+    },
+    "Nat-442": {
+      "source": "ed7bac0ba97fd9a0394589d578ecd42184efe8880d0cc27d03dbcca7e88b5fee",
+      "code": 0,
+      "status": "pass",
+      "ms": 94
+    },
+    "Nat-451": {
+      "source": "29ed641b9faaa731011ce5097abbb49e362a7c2fe0c9ed9dfb4cf601ff4e4620",
+      "code": 0,
+      "status": "pass",
+      "ms": 91
+    },
+    "Nat-460": {
+      "source": "4263a888c44ebe670796441bf60df05d3635e9ba50edee13ada62547c39e1685",
+      "code": 0,
+      "status": "pass",
+      "ms": 89
+    },
+    "Nat-464": {
+      "source": "25538300f05024bd8ebcbc6c3f28c4fcb5a0efa3f7449ff51a34fbece8e1d1fa",
+      "code": 0,
+      "status": "pass",
+      "ms": 95
+    },
+    "Nat-468": {
+      "source": "a99891c82ec4c75344dccbc3fc743f76dbc9218284865a5634f87d209f57e430",
+      "code": 0,
+      "status": "pass",
+      "ms": 92
+    },
+    "Nat-472": {
+      "source": "ae247fe5a1b9bb74436aa2fab41d3acc4337acc77cc2fb17afa57b53dc7cc1e3",
+      "code": 0,
+      "status": "pass",
+      "ms": 92
+    },
+    "Nat-478": {
+      "source": "c481a45481c70b91f69e85b1a76f34064bcf93c2331668fdd6e7f02383a99177",
+      "code": 0,
+      "status": "pass",
+      "ms": 90
+    },
+    "Nat-493": {
+      "source": "98b0ce58791445109fd8622904bf80d4023e52c21c2b98308ce579fb1ab49eed",
+      "code": 0,
+      "status": "pass",
+      "ms": 92
+    },
+    "Nat-503": {
+      "source": "0fc2269a4e286e1e27e3f5b2033c8150301460be5f23c94a4a253227e73dc531",
+      "code": 0,
+      "status": "pass",
+      "ms": 95
+    },
+    "Nat-506": {
+      "source": "c3ce8c0fb6d59acfff1dbb7b350fa88c3ee361c6bb09f745552bf64d615a557a",
+      "code": 0,
+      "status": "pass",
+      "ms": 94
+    },
+    "Nat-511": {
+      "source": "a91c540f6fb85801160c9a77af07f471a74c5f3d0afe51118e25ff973331b6c3",
+      "code": 0,
+      "status": "pass",
+      "ms": 95
+    },
+    "Nat-514": {
+      "source": "8491d280abb788826ead3704ac595ea6b76299f709cf61b2a545a7c1f2ad068f",
+      "code": 0,
+      "status": "pass",
+      "ms": 97
+    },
+    "Nat-534": {
+      "source": "48af0392a55f028172a5c6d95219669c9f84776c452f2a0af13a7e0a1c3d2fcd",
+      "code": 0,
+      "status": "pass",
+      "ms": 95
+    },
+    "Nat-539": {
+      "source": "47390f10936d5d8af4b7b9f43dca8134a4f2e0275df1f0e8578859e4f673e3d2",
+      "code": 0,
+      "status": "pass",
+      "ms": 97
+    },
+    "Nat-570": {
+      "source": "8275a5368e51930f43b72fb32f21fc38dd3ebefbfc6ad259c230ef27dfb9bbe1",
+      "code": 0,
+      "status": "pass",
+      "ms": 93
+    },
+    "Nat-574": {
+      "source": "173384d193212bad363a50be4b76d13891cc05570c1e190b3681950e6566b348",
+      "code": 0,
+      "status": "pass",
+      "ms": 96
+    },
+    "Int-78": {
+      "source": "dcf263f251f84c6ea9a497ab88983bba70d0dd4cefbfd64ecb15fd1cedb9aab3",
+      "code": 0,
+      "status": "pass",
+      "ms": 151
+    },
+    "Int-85": {
+      "source": "d5b3e28c91bd787e0ff61c8b20bc20229428868fe34045f61fe0d584abc536fe",
+      "code": 0,
+      "status": "pass",
+      "ms": 152
+    },
+    "Int-93": {
+      "source": "b8ce090b9408b2e4360c0a5ad9da5a01b53a6aa2ce3959ee96ff31bce8d7982c",
+      "code": 0,
+      "status": "pass",
+      "ms": 154
+    },
+    "Int-99": {
+      "source": "6a16103af6e46a00a6df581fdcaef23044c350e3d1df6bfdd9515c59533e5de3",
+      "code": 0,
+      "status": "pass",
+      "ms": 150
+    },
+    "Int-106": {
+      "source": "e9a11fef6754522a5232ef044185610b3f58f70f94ad2e0d0cbc095b5a23f15b",
+      "code": 0,
+      "status": "pass",
+      "ms": 153
+    },
+    "Int-113": {
+      "source": "74d6d9a590efd239e34378d0deac5b695563e5cade3a79be7c66768d7b7c53fb",
+      "code": 0,
+      "status": "pass",
+      "ms": 155
+    },
+    "Int-130": {
+      "source": "c39c7e42e9b12f7253cf875ba380197590461e3d0334b3113f52f8f4bbc5e048",
+      "code": 0,
+      "status": "pass",
+      "ms": 151
+    },
+    "Int-180": {
+      "source": "f7ce7848326151cfad8f146cbe78996d67d0a85ea885d02ded23501d7a26ea57",
+      "code": 0,
+      "status": "pass",
+      "ms": 157
+    },
+    "Int-189": {
+      "source": "60f84ca166a3617824e4504492c983c9c871a7ed89b51c326e0748ab79f99b6a",
+      "code": 0,
+      "status": "pass",
+      "ms": 160
+    },
+    "Int-192": {
+      "source": "38ac1e76941c89e0db828a2368654fccbeba4794fa3ab1e1934b32983953450e",
+      "code": 0,
+      "status": "pass",
+      "ms": 156
+    },
+    "Int-226": {
+      "source": "e45e760c42ae6bfe24a38f37042e143b962820f4da90401ace098c57086b3aeb",
+      "code": 0,
+      "status": "pass",
+      "ms": 159
+    },
+    "Int-231": {
+      "source": "61e490bc666b4ec7e5bf8aa9a69e4d45d6f9767d6e5554d57fbf13cff892d3c0",
+      "code": 0,
+      "status": "pass",
+      "ms": 154
+    },
+    "Int-236": {
+      "source": "66d88f58e6723673c41211c12eb542344fefee6e22ca1e73462a9a8fc95e8477",
+      "code": 0,
+      "status": "pass",
+      "ms": 162
+    },
+    "Int-266": {
+      "source": "54ca2567a01695ee40680e2648bcee9df04c94ce157baeda6533c1606c867904",
+      "code": 0,
+      "status": "pass",
+      "ms": 162
+    },
+    "Int-272": {
+      "source": "b30e34a322ac4def36bd02b79920417698dd24cc503cd741d81074e0f2b3c658",
+      "code": 0,
+      "status": "pass",
+      "ms": 159
+    },
+    "Int-280": {
+      "source": "da3b861f37df361940fab371031100d33c21f55216c9068e69a068c33aedd38d",
+      "code": 0,
+      "status": "pass",
+      "ms": 162
+    },
+    "Fin-55": {
+      "source": "7a64449e5f7aed7bafd678b092cab5cdd598d86b538c2bab69f353d89923cbb0",
+      "code": 0,
+      "status": "pass",
+      "ms": 156
+    },
+    "Fin-64": {
+      "source": "ca9e2ef532504591e8a26a133108466baf80e828cf05948c30051b778e9469d2",
+      "code": 0,
+      "status": "pass",
+      "ms": 157
+    },
+    "Fin-167": {
+      "source": "cce815376ba483b2f4eb688c289e37a7930ff07ffee49a9cb89a818fbd84d5db",
+      "code": 0,
+      "status": "pass",
+      "ms": 159
+    },
+    "Fin-211": {
+      "source": "a436824c1c736aa871c18e45d50d3b7a18dd37b6505372d6190fb202c0b7b98c",
+      "code": 0,
+      "status": "pass",
+      "ms": 161
+    },
+    "Fin-265": {
+      "source": "e2800d5af650cba55c2495d3959dc0400f864e3b33517384c52988f6ed5a4679",
+      "code": 0,
+      "status": "pass",
+      "ms": 164
+    },
+    "Fin-275": {
+      "source": "f17e435c6da4012db9dad2df1edcd872b75c832fe32dda426bebb4e7e4d0125e",
+      "code": 0,
+      "status": "pass",
+      "ms": 169
+    },
+    "Fin-281": {
+      "source": "8ea9e16ca9a2cd4f3186cf504dd458a64160468a381c189e5358476e0c7da5ae",
+      "code": 0,
+      "status": "pass",
+      "ms": 166
+    },
+    "Fin-289": {
+      "source": "85cefc2d45a3af83196bcc9a03384a17d6b9029f89239da529a49094833ccdc4",
+      "code": 0,
+      "status": "pass",
+      "ms": 162
+    },
+    "Fin-297": {
+      "source": "04210f61ade7e8c075908f124e905a92ef79549b4012d1aed1e01f26d062c4f2",
+      "code": 0,
+      "status": "pass",
+      "ms": 167
+    },
+    "Fin-303": {
+      "source": "8e33ab275666f6ec4cd6931fa29698bb472a734d91e3c47e0d221fce073bfd1f",
+      "code": 0,
+      "status": "pass",
+      "ms": 160
+    },
+    "Fin-343": {
+      "source": "0ef7132367dfb1397e051121a8fad4e1658c83c950fc704ff6861e345c6257c8",
+      "code": 0,
+      "status": "pass",
+      "ms": 159
+    },
+    "Fin-349": {
+      "source": "fee1cfca179646dc4e0cb1d74ef87e7b9fb2d4af600ee4ae5ca709a56e74d5d5",
+      "code": 0,
+      "status": "pass",
+      "ms": 161
+    },
+    "Fin-368": {
+      "source": "887488471fac98a4ae1ea60b0a7ef38b921fb0e215e800b50e2cac7e801fcce3",
+      "code": 0,
+      "status": "pass",
+      "ms": 167
+    },
+    "Fin-406": {
+      "source": "304dd8a1391d199a0a7ea329b3169dbbaf2201d968912c26528f59a4fee65756",
+      "code": 0,
+      "status": "pass",
+      "ms": 167
+    },
+    "List-65": {
+      "source": "e9decb7619142891d66516c36e59e13f2a218415cc10ad7ae9eada6f06180f6c",
+      "code": 0,
+      "status": "pass",
+      "ms": 628
+    },
+    "List-69": {
+      "source": "65eb7793def8909e4271b0048a96baec227af664c4acb818082cacc199185d80",
+      "code": 0,
+      "status": "pass",
+      "ms": 628
+    },
+    "List-74": {
+      "source": "fea3ea9ab8261f58fc318d11740e9c01dbb45154cbd1fc75762cd7edfccd0f4e",
+      "code": 0,
+      "status": "pass",
+      "ms": 637
+    },
+    "List-77": {
+      "source": "7eef4b69927c1409620aafb5433e10a53673e2425275680d7cdb14ed0ed931e8",
+      "code": 0,
+      "status": "pass",
+      "ms": 635
+    },
+    "List-92": {
+      "source": "511a692bc660beb4151b0f5d48fe5131ba0d471ff6a06b5ac0c6803b8ca8a1d4",
+      "code": 0,
+      "status": "pass",
+      "ms": 634
+    },
+    "List-99": {
+      "source": "f773f69a0c662625b36606e6bf915c28e8ccd16bec2445cc9b7673960734d78b",
+      "code": 0,
+      "status": "pass",
+      "ms": 628
+    },
+    "List-117": {
+      "source": "849773008ab002b19d21d3d6e68c44e26c58fd408a8046818c1ca79be8262fe6",
+      "code": 0,
+      "status": "pass",
+      "ms": 632
+    },
+    "List-123": {
+      "source": "65acb45418620b5ed7d51dda460796b6e33221177be7836545f97557ab52f36f",
+      "code": 0,
+      "status": "pass",
+      "ms": 632
+    },
+    "List-134": {
+      "source": "6107a1064d152101327bb474bec716eb6945dbecac8ed1e17c57e21352fd8dc7",
+      "code": 0,
+      "status": "pass",
+      "ms": 641
+    },
+    "List-141": {
+      "source": "b7f5661bfcfa3d79a11e10915cff55c0752dd589798414d5bf141522919fa56c",
+      "code": 0,
+      "status": "pass",
+      "ms": 637
+    },
+    "List-146": {
+      "source": "bfac54ad0343c5c0dc2163259b115b7c38e8364dc1398edcb8d497c325232632",
+      "code": 0,
+      "status": "pass",
+      "ms": 643
+    },
+    "List-152": {
+      "source": "3c6666a326c8663a116edd7e8e894e44ab517f55a8a9f1503ff685219eb6540f",
+      "code": 0,
+      "status": "pass",
+      "ms": 642
+    },
+    "List-159": {
+      "source": "bd2e9dcbddb50d0341f0ce08871a2aed6d731a02b39b3004ce26fcf07459b06c",
+      "code": 0,
+      "status": "pass",
+      "ms": 644
+    },
+    "List-167": {
+      "source": "53b048e7a526a2c6cc76a5ba52981b387d1bb7d563c2be972a156338352c6dcc",
+      "code": 0,
+      "status": "pass",
+      "ms": 640
+    },
+    "List-174": {
+      "source": "aa2d1aaa5396594a883f7d276835ff87a705bce649f03377ccfba22d245a87bb",
+      "code": 0,
+      "status": "pass",
+      "ms": 662
+    },
+    "List-180": {
+      "source": "8e6ccea92dac39692f613d003eedecee2a023308899803def51c7233fcc516da",
+      "code": 0,
+      "status": "pass",
+      "ms": 653
+    },
+    "List-194": {
+      "source": "fb8e6e47bb2cfd2b2aac99368c2bf3cfe8de99c18f5a3e13e3ce7e52c67277c8",
+      "code": 0,
+      "status": "pass",
+      "ms": 767
+    },
+    "List-200": {
+      "source": "5a0263acd4f24d2e1d087c2995e9e1c23775f7b8c784a17d78d81cce4a1bcd85",
+      "code": 0,
+      "status": "pass",
+      "ms": 708
+    },
+    "List-219": {
+      "source": "e777e9854e9027c7dde6dbc950834609134fe00d75211d8d862bca99392232ed",
+      "code": 0,
+      "status": "pass",
+      "ms": 770
+    },
+    "List-225": {
+      "source": "2ca925e0966d845f1e5e5758545b1eb80315ac4f7847504c136df24f72884910",
+      "code": 0,
+      "status": "pass",
+      "ms": 756
+    },
+    "List-230": {
+      "source": "3673c499050289720440049d6d2c5ee1519b8240626cbd5c7bc4c0f95c460451",
+      "code": 0,
+      "status": "pass",
+      "ms": 745
+    },
+    "List-236": {
+      "source": "740e2f19bde52f3fd1a284fe1ccae0c1204cf2e7eaf250621d082dab4183b1b4",
+      "code": 0,
+      "status": "pass",
+      "ms": 782
+    },
+    "List-245": {
+      "source": "cfcca27e64ce7daff45ba74da14f67565e43d887d04c4aef47d7fe3333e5b80b",
+      "code": 0,
+      "status": "pass",
+      "ms": 777
+    },
+    "List-252": {
+      "source": "75a05288ebf56434206a683d3d4b88e061d8e0fe3181e11361e1a5e782c2769c",
+      "code": 0,
+      "status": "pass",
+      "ms": 750
+    },
+    "List-259": {
+      "source": "6f5fe5413ddf8a2bd61302d177aec249484da336a192090d442cee0de41b585e",
+      "code": 0,
+      "status": "pass",
+      "ms": 783
+    },
+    "List-265": {
+      "source": "c74f2dcf4bfbfafa8624003c2425dc5b7310c940c607b054365a0d5842c46c0b",
+      "code": 0,
+      "status": "pass",
+      "ms": 918
+    },
+    "List-273": {
+      "source": "6336e7439a8588dcf17ae7475718ab0d2697352663bb88a4d14f196a8f2f6cff",
+      "code": 0,
+      "status": "pass",
+      "ms": 875
+    },
+    "List-278": {
+      "source": "b2c4dd10118adcfa9b978ac5cdb4f8d6f19ef27d668952df24140a13d4af39be",
+      "code": 0,
+      "status": "pass",
+      "ms": 834
+    },
+    "List-285": {
+      "source": "90bd2acd6dd24dad54c554648c67b3d1b625185205ddcb255fbd20d6fac24172",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:286:86: TacticRefused: `first_of` takes a list of calls of tactics, each with a list or nothing and no other argument, such as `first_of (search L, grind L')` (in `mem_of_mem-take`)\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: `suc_inj` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Perm`, `map`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: `mem-append_right` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:44: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 47 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 525 of the kernel item(s) this session admitted\n",
+      "ms": 771
+    },
+    "List-288": {
+      "source": "03debbcddc21852cf7564df8215d4e4fbcd4357e8a1a638276d0f4aaad31e623",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:289:86: TacticRefused: `first_of` takes a list of calls of tactics, each with a list or nothing and no other argument, such as `first_of (search L, grind L')` (in `mem_of_mem-drop`)\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: `suc_inj` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Perm`, `map`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:44: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 48 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 525 of the kernel item(s) this session admitted\n",
+      "ms": 734
+    }
+  }
+}

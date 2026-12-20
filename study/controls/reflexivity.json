@@ -1,0 +1,721 @@
+{
+  "freeze": "4fc68197447fef2cfda629e8b0e526c7c4d33aa2a124395c001e22f929b81d5d",
+  "tool": {
+    "rattle": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+    "binary": "59c8a6c8d6f46bb50d8fde8a657619f7a9a3261ffe7410c1378cd3f3de4caa56",
+    "flags": [
+      "check",
+      "--no-cache",
+      "--no-advice",
+      "-j",
+      "1",
+      "src/Lib.antt"
+    ],
+    "extensions": [
+      "nat"
+    ]
+  },
+  "submission": "5034d331d8691e64e04188f5b9223e631095e916c85396e28193f2474a96d1f8",
+  "rows": {
+    "Nat-88": {
+      "source": "56ce9ee675749fb931583b225bbe211b3b598e1b1354026de4a68dc74e1101b2",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:90:22: TypeMismatch: expected type `n + suc m ≡ suc m + n`, but this has type `n + suc m ≡ n + suc m` (in `add_comm`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:33:41: warning: `◌∙◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 12 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 73
+    },
+    "Nat-93": {
+      "source": "71f9c88c8694db9eae05acff4489aced2e18640f383b01ac0d081677da22c10b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:94:23: TypeMismatch: expected type `n + (m + k) ≡ m + (n + k)`, but this has type `n + (m + k) ≡ n + (m + k)` (in `add_left_comm`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 13 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 72
+    },
+    "Nat-102": {
+      "source": "10338fcdbe82975ba54a4fc06561407ecd9bb4962c3a5596eadf69bc5e489a63",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:104:21: TypeMismatch: expected type `suc n * suc m ≡ n * suc m + suc m`, but this has type `suc n * suc m ≡ suc n * suc m` (in `suc-mul`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 15 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 73
+    },
+    "Nat-110": {
+      "source": "97187b263e3f1400089fd9586b1c53f53871f31a6c3b3b02dda83bc41ec74860",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:112:22: TypeMismatch: expected type `n * suc m ≡ suc m * n`, but this has type `n * suc m ≡ n * suc m` (in `mul_comm`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 16 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 73
+    },
+    "Nat-122": {
+      "source": "7e41ba8c435d2048d40acd584bd1631e266e625fb877deb1b67d286957e13528",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:124:23: TypeMismatch: expected type `n * (m + suc k) ≡ n * m + n * suc k`, but this has type `n * (m + suc k) ≡ n * (m + suc k)` (in `mul-add`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 19 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 75
+    },
+    "Nat-127": {
+      "source": "b0444956b8d6ad52d705eebc706290337dc98b5fc3ac0e36b54751830bfe73bc",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:128:17: TypeMismatch: expected type `(n + m) * k ≡ n * k + m * k`, but this has type `(n + m) * k ≡ (n + m) * k` (in `add-mul`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 20 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 74
+    },
+    "Nat-135": {
+      "source": "df7c973be3b3e2794d860ed8b5dff0a65e574fa6f8f8b379c4d3690885c319af",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:137:25: TypeMismatch: expected type `n * m * suc k ≡ n * (m * suc k)`, but this has type `n * m * suc k ≡ n * m * suc k` (in `mul_assoc`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 21 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 75
+    },
+    "Nat-140": {
+      "source": "dd34d0fd10e7977ddc8e56345eaabe9e9cc7d401887ac6136adedc1f6a55d1a3",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:141:13: TypeMismatch: expected type `two * n ≡ n + n`, but this has type `two * n ≡ two * n` (in `two-mul`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 22 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 73
+    },
+    "Nat-145": {
+      "source": "1b92609004a7cbc43d4bb3add160b7f9e7b72dd36024dc3bcc18db976d04cf67",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:146:23: TypeMismatch: expected type `n * (m * k) ≡ m * (n * k)`, but this has type `n * (m * k) ≡ n * (m * k)` (in `mul_left_comm`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 23 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 76
+    },
+    "Nat-148": {
+      "source": "6d4ccf1d762aef292adbe2a2b653f776410525c5a6d0d5a5f93ac7397b1b121c",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:149:24: TypeMismatch: expected type `n * m * k ≡ n * k * m`, but this has type `n * m * k ≡ n * m * k` (in `mul_right_comm`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 24 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 75
+    },
+    "Nat-152": {
+      "source": "c0ea1dc7f592c5cff5a5b8edfc99016d0c56a0405cd295daabfc1246d0c7f1f9",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:154:15: TypeMismatch: expected type `three * n ≡ n + n + n`, but this has type `three * n ≡ three * n` (in `three-mul`)\nsrc/Lib.antt:29:21: warning: nothing in this file uses `Discrete`, `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 25 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 76
+    },
+    "Nat-183": {
+      "source": "84ee56e9931a5c8da1337fb4d5cb47c4b36c3d80cc95c06a628b75b284aa315d",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:188:30: TypeMismatch: in `ℕ_discrete`: expected type `Dec (suc m ≡ suc n)`, but this has type `◌≡◌ {?ℓ0} {A = ?0 m n} (?1 m n) (?1 m n)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 188:30), `?1` is the implicit argument {a} of `refl` (introduced at 188:30), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 188:30)\nsrc/Lib.antt:29:31: warning: nothing in this file uses `hedberg`, `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌↔◌`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 31 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 76
+    },
+    "Nat-231": {
+      "source": "357b0a139f191c996ae2d811b610d85e0771eb1936ec08a9ca10e08e9d3eda3b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:232:18: TypeMismatch: in `suc-le-suc_iff`: expected type `◌↔◌ {0, 0} (suc n ≤ suc m) (n ≤ m)`, but this has type `◌≡◌ {?ℓ0} {A = ?0} ?1 ?1`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 232:18), `?1` is the implicit argument {a} of `refl` (introduced at 232:18), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 232:18); `n`, `m` are not in scope here, so what is shown does not paste back as it stands; those that their clause passes over on the left, as `_` or implicit arguments, name there first:\n    `{name = …}`\nsrc/Lib.antt:29:40: warning: nothing in this file uses `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 39 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 78
+    },
+    "Nat-235": {
+      "source": "4cc6946c22c2425e1bb1a540912eeb66388baaf4d1e4525a20ef761e2763ab53",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:237:41: TypeMismatch: expected type `suc-le-suc p ≡ suc-le-suc q`, but this has type `suc-le-suc p ≡ suc-le-suc p` (in `le_prop`)\nsrc/Lib.antt:29:40: warning: nothing in this file uses `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 40 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 80
+    },
+    "Nat-239": {
+      "source": "51ed6efed3fbe38be1e3e71304223643241e3c2cd953d0516a172233d1d8553d",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:240:30: TypeMismatch: expected type `i ≡ j`, but this has type `i ≡ i` (in `Fin-val_path`)\nsrc/Lib.antt:29:40: warning: nothing in this file uses `prop→set`, `Σ_prop_path`: take them off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 41 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 80
+    },
+    "Nat-259": {
+      "source": "1f858a6941b08565400c3d8141b5afbcce82e656230f047df37b4cba79851ca6",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:262:38: TypeMismatch: in `le_of_eq`: expected type `suc n ≤ suc m`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n m p} (?1 n m p) (?1 n m p)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 262:38), `?1` is the implicit argument {a} of `refl` (introduced at 262:38), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 262:38)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 44 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 80
+    },
+    "Nat-341": {
+      "source": "f2ad7d43518ffbbd248d235a361b5ecde863ac45abe329aa75562e559618786e",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:344:42: TypeMismatch: in `lt_of_not-le`: expected type `suc m < suc n`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n m f} (?1 n m f) (?1 n m f)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 344:42), `?1` is the implicit argument {a} of `refl` (introduced at 344:42), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 344:42)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:32:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 61 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 87
+    },
+    "Nat-364": {
+      "source": "f4b54c256f029c2465296b147675abb366a5333212a13d1e89bc530c8d9dff28",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:365:18: TypeMismatch: in `le_intro`: expected type `n ≤ m`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n k p} (?1 n k p) (?1 n k p)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 365:18), `?1` is the implicit argument {a} of `refl` (introduced at 365:18), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 365:18); `m` is not in scope here, so what is shown does not paste back as it stands; if its clause passes it over on the left, as `_` or an implicit argument, name it there first: `{name = …}`\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 65 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 87
+    },
+    "Nat-367": {
+      "source": "bcab2cd26170f9868acdc7f52acf2bdc9d28f21d204b32d523b8cd1d41bdc3e9",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:369:34: TypeMismatch: in `le_dest`: expected type `(x : ℕ) × suc n + x ≡ suc m'`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n h} (?1 n h) (?1 n h)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 369:34), `?1` is the implicit argument {a} of `refl` (introduced at 369:34), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 369:34); `m'` is not in scope here, so what is shown does not paste back as it stands; if its clause passes it over on the left, as `_` or an implicit argument, name it there first: `{name = …}`\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 66 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 87
+    },
+    "Nat-389": {
+      "source": "fd566bf93e9c322dd5270611714bbc87cd97394e930ac20e701c341aee7d3729",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:390:24: TypeMismatch: expected type `n + m + k ≡ n + k + m`, but this has type `n + m + k ≡ n + m + k` (in `add_right_comm`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 71 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 87
+    },
+    "Nat-395": {
+      "source": "257214efc205ff9a8dc7b2a739906f11e3b24af9928d267999d94ab1dce624ca",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:397:30: TypeMismatch: in `add_right_cancel`: expected type `◌≡◌ {A = ℕ} n k`, but this has type `◌≡◌ {A = ℕ} n n`\n  `n`, `k` are not in scope here, so what is shown does not paste back as it stands; those that their clause passes over on the left, as `_` or implicit arguments, name there first: `{name = …}`\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 72 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 91
+    },
+    "Nat-399": {
+      "source": "fcda29e27e06b66de997eb44eda527cbc4c0b2658db45440c1e1ea6cd1f9a19a",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:400:31: TypeMismatch: expected type `m ≡ k`, but this has type `m ≡ m` (in `add_left_cancel`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 73 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 90
+    },
+    "Nat-408": {
+      "source": "ce1116f30c48d6a51d69cdb29ef1a9efa7c78427c57d09b44d68a3aec3b0c1f1",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:413:53: TypeMismatch: expected type `suc m ≡ suc k`, but this has type `suc m ≡ suc m` (in `eq_of_mul-eq-mul_left`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 74 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 88
+    },
+    "Nat-416": {
+      "source": "099a25230251d769c6e6b09a3dcc1a8a0013bc7f70d09afb59b80ed46e5c0108",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:417:36: TypeMismatch: expected type `n ≡ k`, but this has type `n ≡ n` (in `eq_of_mul-eq-mul_right`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 75 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 86
+    },
+    "Nat-442": {
+      "source": "184dc68383248d116baddba751ae2423b3043e717caf2faf985166089514e50f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:445:70: TypeMismatch: in `sub-lt_left_of_lt-add`: expected type `suc k - suc n < m`, but this has type `◌≡◌ {?ℓ4} {A = ?0 n k m H h} (?1 n k m H h) (?1 n k m H h)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 445:70), `?1` is the implicit argument {a} of `refl` (introduced at 445:70), `?ℓ4` is the level argument {ℓ} of `refl` (introduced at 445:70)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 79 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 93
+    },
+    "Nat-451": {
+      "source": "da7780561af35e34c29e26e16f960382b3623feea697a4912aaca49c294ac779",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:453:20: TypeMismatch: expected type `suc n - suc n ≡ 0`, but this has type `suc n - suc n ≡ suc n - suc n` (in `sub_self`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 80 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 92
+    },
+    "Nat-460": {
+      "source": "747d0eda3c19ea6b36182667117aed5d332c8a3e5b6c714d634c09c9634b7f60",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:462:28: TypeMismatch: expected type `n + suc m - suc m ≡ n`, but this has type `n + suc m - suc m ≡ n + suc m - suc m` (in `add-sub_cancel`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 82 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 92
+    },
+    "Nat-464": {
+      "source": "28fe5028c58f5b28aa26a1726fe6fe20fbceb884fb1d1646b75c37726d9c0878",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:465:27: TypeMismatch: expected type `n + m - n ≡ m`, but this has type `n + m - n ≡ n + m - n` (in `add-sub_cancel_left`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 83 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 90
+    },
+    "Nat-468": {
+      "source": "43cb4e3e01fb33fb04744a8566673ee5fe28ad72a4d1fe56d84fa5080f282924",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:470:52: TypeMismatch: expected type `suc n - suc m ≡ 0`, but this has type `suc n - suc m ≡ suc n - suc m` (in `sub-eq-zero_of_le`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 84 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 94
+    },
+    "Nat-472": {
+      "source": "ed6f4e4d1eb98ff5d367ccf298bff18e3c191d7dafc593adf5e8e59ac1ebd159",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:475:47: TypeMismatch: in `le_of_sub-eq-zero`: expected type `suc n ≤ suc m`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n m p} (?1 n m p) (?1 n m p)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 475:47), `?1` is the implicit argument {a} of `refl` (introduced at 475:47), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 475:47)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 85 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 92
+    },
+    "Nat-478": {
+      "source": "77ef850b6f6893fbd9a8fc8470462931c367cc0529508cd5ed036ceb2a8c4723",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:479:22: TypeMismatch: in `sub-eq-zero_iff_le`: expected type `◌↔◌ {0, 0} (n - m ≡ 0) (n ≤ m)`, but this has type `◌≡◌ {?ℓ1} {A = ?0} ?1 ?1`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 479:22), `?1` is the implicit argument {a} of `refl` (introduced at 479:22), `?ℓ1` is the level argument {ℓ} of `refl` (introduced at 479:22); `n`, `m` are not in scope here, so what is shown does not paste back as it stands; those that their clause passes over on the left, as `_` or implicit arguments, name there first:\n    `{name = …}`\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 86 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 93
+    },
+    "Nat-493": {
+      "source": "0c102773030af724bc715d4d8701baea37d889104b73755de12b653bc9bb40be",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:494:27: TypeMismatch: expected type `m + (n - m) ≡ n`, but this has type `m + (n - m) ≡ m + (n - m)` (in `add-sub_of_le`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 88 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 94
+    },
+    "Nat-503": {
+      "source": "079ba873e2c32c69ffa243e68fd205a52bacbefbbebec756ef3e0a742c53ed88",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:504:24: TypeMismatch: expected type `n - m - k ≡ n - k - m`, but this has type `n - m - k ≡ n - m - k` (in `sub_right_comm`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 90 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 94
+    },
+    "Nat-506": {
+      "source": "9397d3249e2103b041be4512792b2a2471471e9e3851d75eddffd6eba320a45b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:508:50: TypeMismatch: expected type `n + suc m - suc k ≡ n + (suc m - suc k)`, but this has type `n + suc m - suc k ≡ n + suc m - suc k` (in `add-sub_assoc`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 91 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 97
+    },
+    "Nat-511": {
+      "source": "69f3bf713106e80ccd03bce24d042cd74dfecca11c0db379c8f970ac2a5b81a5",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:512:26: TypeMismatch: in `eq-sub_of_add-eq`: expected type `a ≡ c - b`, but this has type `a ≡ a`\n  `c` is not in scope here, so what is shown does not paste back as it stands; if its clause passes it over on the left, as `_` or an implicit argument, name it there first: `{name = …}`\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_map`, `∥∥₁_map₂`, `∥∥₁_prop`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: `std.Logic.Iff` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 92 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 95
+    },
+    "Nat-514": {
+      "source": "98d1789f67d287f522249b029511e7669b4c089477c3f685e6d48039e6983796",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:519:42: TypeMismatch: in `sub-pos_iff_lt`: expected type `0 < suc n - suc m ↔ suc m < suc n`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n m} (?1 n m) (?1 n m)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 519:42), `?1` is the implicit argument {a} of `refl` (introduced at 519:42), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 519:42)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: `∥∥₁_elim` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:40: warning: `∥∥₁_map` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:49: warning: `∥∥₁_map₂` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:59: warning: `∥∥₁_prop` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 93 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 91
+    },
+    "Nat-534": {
+      "source": "ec407e122111d4565172252f00713a95258a8df3110d6f03ba1fa9ecbc231397",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:536:23: TypeMismatch: expected type `a ^ (m + suc n) ≡ a ^ m * a ^ suc n`, but this has type `a ^ (m + suc n) ≡ a ^ (m + suc n)` (in `pow-add`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: `∥∥₁_elim` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:40: warning: `∥∥₁_map` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:49: warning: `∥∥₁_map₂` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:59: warning: `∥∥₁_prop` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 96 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 97
+    },
+    "Nat-539": {
+      "source": "82e00381f258a71d8713299e566363bd3db2b9af4b07622c75ba9867faa3c317",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:540:18: TypeMismatch: expected type `two ^ suc n ≡ two ^ n + two ^ n`, but this has type `two ^ suc n ≡ two ^ suc n` (in `two-pow-succ`)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: `∥∥₁_elim` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:40: warning: `∥∥₁_map` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:49: warning: `∥∥₁_map₂` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:59: warning: `∥∥₁_prop` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 97 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 97
+    },
+    "Nat-570": {
+      "source": "84005baecd7f6008b3ec773ac3fc8fed03e94aeb61b9b0b9d011e4f8998a92c5",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:572:25: TypeMismatch: in `le-add_left`: expected type `suc n ≤ m + suc n`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n m} (?1 n m) (?1 n m)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 572:25), `?1` is the implicit argument {a} of `refl` (introduced at 572:25), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 572:25)\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: `∥∥₁_elim` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:40: warning: `∥∥₁_map` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:49: warning: `∥∥₁_map₂` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:59: warning: `∥∥₁_prop` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 101 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 95
+    },
+    "Nat-574": {
+      "source": "f1eb65b23501d87247e9cc08be5336104d8ca1ad1f2184c6e4638d82c74257fc",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:575:17: TypeMismatch: in `lt_trans`: expected type `n < k`, but this has type `◌≡◌ {?ℓ0} {A = ?0 h h'} (?1 h h') (?1 h h')`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 575:17), `?1` is the implicit argument {a} of `refl` (introduced at 575:17), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 575:17); `n`, `k` are not in scope here, so what is shown does not paste back as it stands; those that their clause passes over on the left, as `_` or implicit arguments, name there first:\n    `{name = …}`\nsrc/Lib.antt:29:40: warning: `prop→set` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:30: warning: `∥∥₁_elim` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:40: warning: `∥∥₁_map` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:49: warning: `∥∥₁_map₂` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:59: warning: `∥∥₁_prop` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 102 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 97
+    },
+    "Int-78": {
+      "source": "6a10380489bff86db9d2e7093639295b0ed33b5b3917d75179287d61b29dc16f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:82:31: TypeMismatch: in `suc_ℤ-+ℤ`: as printed, the two types differ only where one has `(m +ℤ negsuc (suc n))` (expected), right after `suc_ℤ m +ℤ negsuc (suc n) ≡ suc_ℤ`\n  and the other has `m +ℤ negsuc (suc n)` (found)\n  expected type `suc_ℤ m +ℤ negsuc (suc n) ≡ suc_ℤ (m +ℤ negsuc (suc n))`, but this has type `suc_ℤ m +ℤ negsuc (suc n) ≡ suc_ℤ m +ℤ negsuc (suc n)`\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 11 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 149
+    },
+    "Int-85": {
+      "source": "4583d16aa3a13053c76d4c42a21f49517c6164d1376f966a9329e491c6f06c6f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:90:32: TypeMismatch: in `pred_ℤ-+ℤ`: as printed, the two types differ only where one has `(m +ℤ negsuc (suc n))`\n  (expected), right after `pred_ℤ m +ℤ negsuc (suc n) ≡ pred_ℤ`, and the other has `m +ℤ negsuc (suc n)` (found)\n  expected type `pred_ℤ m +ℤ negsuc (suc n) ≡ pred_ℤ (m +ℤ negsuc (suc n))`, but this has type `pred_ℤ m +ℤ negsuc (suc n) ≡ pred_ℤ m +ℤ negsuc (suc n)`\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 12 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 154
+    },
+    "Int-93": {
+      "source": "0014ccdf57fd68b7d603821278b51201b497386879b89e9098f61fd2c3bad805",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:97:27: TypeMismatch: expected type `pos 0 +ℤ negsuc (suc n) ≡ negsuc (suc n)`, but this has type `pos 0 +ℤ negsuc (suc n) ≡ pos 0 +ℤ negsuc (suc n)` (in `+ℤ_idl`)\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 13 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 155
+    },
+    "Int-99": {
+      "source": "39f1facc56177cb96e437be2c1d1cef53304f72384450cb6e9e1b0926b3b7fc0",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:103:33: TypeMismatch: in `+ℤ_assoc`: as printed, the two types differ only where one has `(b +ℤ negsuc (suc n))` (expected), right after `a +ℤ b +ℤ negsuc (suc n) ≡ a +ℤ`\n  and the other has `b +ℤ negsuc (suc n)` (found)\n  expected type `a +ℤ b +ℤ negsuc (suc n) ≡ a +ℤ (b +ℤ negsuc (suc n))`, but this has type `a +ℤ b +ℤ negsuc (suc n) ≡ a +ℤ b +ℤ negsuc (suc n)`\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 14 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 156
+    },
+    "Int-106": {
+      "source": "34690a0076d2da60b05361a692e23eba03aa123305ab8d43373afcad9f5d0fcf",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:108:26: TypeMismatch: in `pos_suc+negsuc`: as printed, the two types differ only where one has `0` (expected), right after `pos (suc (suc m)) +ℤ negsuc (suc m) ≡ pos`\n  and the other has `(suc (suc m)) +ℤ negsuc (suc m)` (found)\n  expected type `pos (suc (suc m)) +ℤ negsuc (suc m) ≡ pos 0`, but this has type `pos (suc (suc m)) +ℤ negsuc (suc m) ≡ pos (suc (suc m)) +ℤ negsuc (suc m)`\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 15 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 156
+    },
+    "Int-113": {
+      "source": "356e51c88029b7e4bf904afd8d5ee91a9a326f720001db1e08632d3c53648685",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:115:26: TypeMismatch: in `negsuc+pos_suc`: as printed, the two types differ only where one has `pos 0` (expected), right after `negsuc (suc m) +ℤ pos (suc (suc m)) ≡`\n  and the other has `negsuc (suc m) +ℤ pos (suc (suc m))` (found)\n  expected type `negsuc (suc m) +ℤ pos (suc (suc m)) ≡ pos 0`, but this has type `negsuc (suc m) +ℤ pos (suc (suc m)) ≡ negsuc (suc m) +ℤ pos (suc (suc m))`\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 16 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 155
+    },
+    "Int-130": {
+      "source": "e36afe9f2ae9845c5d71d14b8235897119faf68e5f71fa6af620c26164406a9b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:134:30: TypeMismatch: expected type `m +ℤ negsuc (suc n) ≡ negsuc (suc n) +ℤ m`, but this has type `m +ℤ negsuc (suc n) ≡ m +ℤ negsuc (suc n)` (in `+ℤ_comm`)\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 19 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 154
+    },
+    "Int-180": {
+      "source": "4762f5c0a6a1663397acef1a66d430d6e0c16e1ab2a7bb1939afda2d3898af06",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:186:31: TypeMismatch: in `neg_ℤ-+ℤ`: as printed, the two types differ only where one has `m +ℤ neg_ℤ (negsuc (suc n))`\n  (expected), right after `neg_ℤ (m +ℤ negsuc (suc n)) ≡ neg_ℤ`, and the other has `(m +ℤ negsuc (suc n))` (found)\n  expected type `neg_ℤ (m +ℤ negsuc (suc n)) ≡ neg_ℤ m +ℤ neg_ℤ (negsuc (suc n))`, but this has type `neg_ℤ (m +ℤ negsuc (suc n)) ≡ neg_ℤ (m +ℤ negsuc (suc n))`\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 26 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 157
+    },
+    "Int-189": {
+      "source": "3735b0ad18a73455d0f4dbc9d3da3d572096441f14b108118722766a0523e940",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:190:23: TypeMismatch: expected type `m +ℤ k -ℤ k ≡ m`, but this has type `m +ℤ k -ℤ k ≡ m +ℤ k -ℤ k` (in `+ℤ-neg_ℤ_cancel`)\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 27 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 158
+    },
+    "Int-192": {
+      "source": "a6cf495c19424c86384875124281e880772efc3f6b57c762b2dda14c3abe547f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:193:20: TypeMismatch: expected type `m -ℤ k +ℤ k ≡ m`, but this has type `m -ℤ k +ℤ k ≡ m -ℤ k +ℤ k` (in `-ℤ-+ℤ_cancel`)\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`, `◌+◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 28 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 157
+    },
+    "Int-226": {
+      "source": "2d7e525a6420df22fbbb4bc2d55f7d85dd9cd6763ac7b798c759abb5b14cf3e4",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:228:23: TypeMismatch: expected type `m *ℤ negsuc (suc n) ≡ neg_ℤ (m *ℤ pos (suc (suc n)))`, but this has type `m *ℤ negsuc (suc n) ≡ m *ℤ negsuc (suc n)` (in `*ℤ-negsuc`)\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: nothing in this file uses `ℕ_discrete`, `◌*◌`: take them off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 34 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 157
+    },
+    "Int-231": {
+      "source": "2aecc27d4c20e66f8d7234ce8196323d67871c27e5d969e972086cc6fd1e2301",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:233:24: TypeMismatch: expected type `pos m *ℤ pos (suc n) ≡ pos (m * suc n)`, but this has type `pos m *ℤ pos (suc n) ≡ pos m *ℤ pos (suc n)` (in `pos-*ℤ-pos`)\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: `ℕ_discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 35 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 161
+    },
+    "Int-236": {
+      "source": "701da172f651e562fde1454bcb11cfe2fbac6915e6281044f8b78ea95239c6d1",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:237:21: TypeMismatch: expected type `pos m *ℤ negsuc n ≡ neg_ℤ (pos (m * suc n))`, but this has type `pos m *ℤ negsuc n ≡ pos m *ℤ negsuc n` (in `pos-*ℤ-negsuc`)\nsrc/Lib.antt:17:21: warning: nothing in this file uses `Discrete`, `hedberg`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: `ℕ_discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:21:29: warning: nothing in this file uses `subst`, `◌∎`, `◌≡⟨◌⟩◌`: take them off the `use` line\nsrc/Lib.antt: 36 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 161
+    },
+    "Int-266": {
+      "source": "2429a1738566d12216f885cdcbd8974ed44f7be6998b62a900bc10ba005387ef",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:267:17: TypeMismatch: expected type `pred_ℤ m *ℤ k ≡ m *ℤ k -ℤ k`, but this has type `pred_ℤ m *ℤ k ≡ pred_ℤ m *ℤ k` (in `pred_ℤ-*ℤ`)\nsrc/Lib.antt:17:21: warning: `Discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:17:31: warning: `hedberg` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: `ℕ_discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:21:29: warning: `subst` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 38 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 160
+    },
+    "Int-272": {
+      "source": "08e34f8d69b3297c12499e2674e13909af71a3457f5f597268cae57bb450edc4",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:277:30: TypeMismatch: expected type `m *ℤ negsuc (suc n) ≡ negsuc (suc n) *ℤ m`, but this has type `m *ℤ negsuc (suc n) ≡ m *ℤ negsuc (suc n)` (in `*ℤ_comm`)\nsrc/Lib.antt:17:21: warning: `Discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:17:31: warning: `hedberg` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: `ℕ_discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:21:29: warning: `subst` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 39 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 161
+    },
+    "Int-280": {
+      "source": "7b0ed1eef44383a0b79c7792d2e12f92acf2dc681c412f178af6348766dc8e4a",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:281:21: TypeMismatch: expected type `negsuc m *ℤ pos n ≡ neg_ℤ (pos (suc m * n))`, but this has type `negsuc m *ℤ pos n ≡ negsuc m *ℤ pos n` (in `negsuc-*ℤ-pos`)\nsrc/Lib.antt:17:21: warning: `Discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:17:31: warning: `hedberg` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:32: warning: `ℕ_discrete` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:21:29: warning: `subst` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 40 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 165
+    },
+    "Fin-55": {
+      "source": "ae120d5de8e46ce6e60450b88e3eb88e9475dffacfb27ad59dcab76ae2698e6a",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:56:23: TypeMismatch: in `ext_iff`: expected type `i ≡ j ↔ i.0 ≡ j.0`, but this has type `◌≡◌ {?ℓ2} {A = ?0 n i j} (?1 n i j) (?1 n i j)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 56:23), `?1` is the implicit argument {a} of `refl` (introduced at 56:23), `?ℓ2` is the level argument {ℓ} of `refl` (introduced at 56:23)\nsrc/Lib.antt:25:21: warning: `hedberg` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:26:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`, `◌≢◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:28:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:10: warning: nothing in this file uses `Fin-discrete`, `eq-or-lt_of_le`, `le-add_right`, `le_of_eq`, `le_of_suc-le-suc`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: nothing in this file uses `le_prop`, `lt-suc_self`, `lt_irrefl`, `lt_of_le_of_lt`, `lt_of_lt_of_le`, `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:5: warning: nothing in this file uses `not-suc-le-zero`, `one`, `pos_of_ne-zero`, `sub-add_cancel`, `suc`, `suc-le-suc`, `suc-ne-zero`, `two`, `zero`: take them off the `use` line\nsrc/Lib.antt:33:5: warning: nothing in this file uses `zero-le`, `ℕ_set`, `◌%◌`, `◌+◌`, `◌-◌`, `◌≤◌`: take them off the `",
+      "ms": 151
+    },
+    "Fin-64": {
+      "source": "3fd08e86395e35320a15a5b071830c87c23ced59db34f05a6016155fbd01440f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:65:32: TypeMismatch: in `val-ne_of_ne`: expected type `⊥`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n i j h p} (?1 n i j h p) (?1 n i j h p)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 65:32), `?1` is the implicit argument {a} of `refl` (introduced at 65:32), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 65:32)\nsrc/Lib.antt:25:21: warning: `hedberg` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:26:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:28:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:10: warning: nothing in this file uses `Fin-discrete`, `eq-or-lt_of_le`, `le-add_right`, `le_of_eq`, `le_of_suc-le-suc`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: nothing in this file uses `le_prop`, `lt-suc_self`, `lt_irrefl`, `lt_of_le_of_lt`, `lt_of_lt_of_le`, `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:5: warning: nothing in this file uses `not-suc-le-zero`, `one`, `pos_of_ne-zero`, `sub-add_cancel`, `suc`, `suc-le-suc`, `suc-ne-zero`, `two`, `zero`: take them off the `use` line\nsrc/Lib.antt:33:5: warning: nothing in this file uses `zero-le`, `ℕ_set`, `◌%◌`, `◌+◌`, `◌-◌`, `◌≤◌`: take them off the `use` l",
+      "ms": 151
+    },
+    "Fin-167": {
+      "source": "d28657128beec596472ad455598d971a2f48a89038efe2b6c2e47ef444679c1b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:168:19: TypeMismatch: expected type `cast e i ≡ i`, but this has type `cast e i ≡ cast e i` (in `cast_refl`)\nsrc/Lib.antt:25:21: warning: `hedberg` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:26:20: warning: nothing in this file uses `inl`, `inr`, `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`, `◌⊎◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:28:5: warning: `std.Nat` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:10: warning: nothing in this file uses `Fin-discrete`, `eq-or-lt_of_le`: take them off the `use` line\nsrc/Lib.antt:31:5: warning: nothing in this file uses `le_prop`, `lt_irrefl`, `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `sub-add_cancel`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:17: warning: nothing in this file uses `ℕ_set`, `◌%◌`, `◌-◌`: take them off the `use` line\nsrc/Lib.antt:35:23: warning: nothing in this file uses `fst_path`, `subst`, `subst_refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 33 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 155
+    },
+    "Fin-211": {
+      "source": "c900053b6a27ddfa6c7de8e70bba4552c6695375d4ecd74552c47d341c2ed1aa",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:213:30: TypeMismatch: expected type `◌≡◌ {A = k ≡ m ⊎ k < m} (inr q) (inr p)`, but this has type `◌≡◌ {A = k ≡ m ⊎ k < m} (inr q) (inr q)` (in `split_lt`)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:38: warning: `eq-or-lt_of_le` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:5: warning: nothing in this file uses `le_prop`, `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:35:23: warning: nothing in this file uses `fst_path`, `subst_refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 40 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 158
+    },
+    "Fin-265": {
+      "source": "32579453076fe33b671df1ffb9fc8ebecdb6293d46d595d31d2f6e2ac9f94f34",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:272:33: TypeMismatch: in `last_cases_on`: expected type `motive i`, but this has type `◌≡◌ {?ℓ1} {A = ?0 n motive l c i p} (?1 n motive l c i p) (?1 n motive l c i p)`\n  here `?0` is the implicit argument {A} of `refl` (introduced at 272:33), `?1` is the implicit argument {a} of `refl` (introduced at 272:33), `?ℓ1` is the level argument {ℓ} of `refl` (introduced at 272:33)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:38: warning: `eq-or-lt_of_le` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:35:23: warning: nothing in this file uses `fst_path`, `subst_refl`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 47 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 160
+    },
+    "Fin-275": {
+      "source": "de3afced5e26c2b209576d9a78d2d1432db3f17c8e8ac10a6ad583360659bed0",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:277:22: TypeMismatch: in `last_cases`: expected type `motive i`, but this has type `◌≡◌ {?ℓ0} {A = ?0 n motive l c i} (?1 n motive l c i) (?1 n motive l c i)`\n  here `?0` is the implicit argument {A} of `refl` (introduced at 277:22), `?1` is the implicit argument {a} of `refl` (introduced at 277:22), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 277:22)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:30:38: warning: `eq-or-lt_of_le` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:35:23: warning: nothing in this file uses `fst_path`, `subst_refl`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 48 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 160
+    },
+    "Fin-281": {
+      "source": "f08a62d60a525a583d8b9303faf720928ad6d5e1f8ed176b163773c1ddd5fc1b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:283:17: TypeMismatch: expected type `last_cases_on l c (last n) (inl e) ≡ l`, but this has type `last_cases_on l c (last n) (inl e) ≡ last_cases_on l c (last n) (inl e)` (in `on_eq`)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:35:23: warning: nothing in this file uses `fst_path`, `subst_refl`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 49 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 158
+    },
+    "Fin-289": {
+      "source": "b5fbdc24254f91736f260a309564e003158336360ca58bf6a9393ae08eb301b7",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:291:17: TypeMismatch: in `on_lt`: as printed, the two types differ only where one has `c i` (expected), right after `last_cases_on l c (cast_succ i) (inr i.1) ≡`\n  and the other has `last_cases_on l c (cast_succ i) (inr i.1)` (found)\n  expected type `last_cases_on l c (cast_succ i) (inr i.1) ≡ c i`, but this has type `last_cases_on l c (cast_succ i) (inr i.1) ≡ last_cases_on l c (cast_succ i) (inr i.1)`\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:35:23: warning: `fst_path` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 50 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 162
+    },
+    "Fin-297": {
+      "source": "0fae55ffdf3029597d8ca0c8f2a3cbba36ea7f66dc9be9aeea35e09c6e79e6ad",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:299:25: TypeMismatch: expected type `last_cases l c (last n) ≡ l`, but this has type `last_cases l c (last n) ≡ last_cases l c (last n)` (in `last_cases-last`)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:35:23: warning: `fst_path` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 51 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 163
+    },
+    "Fin-303": {
+      "source": "6cf22f99b7ca7a5157e45f0ce382040dbeec112aae1f5ac489713e8aa2fb9f49",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:306:32: TypeMismatch: expected type `last_cases l c (cast_succ i) ≡ c i`, but this has type `last_cases l c (cast_succ i) ≡ last_cases l c (cast_succ i)` (in `last_cases-cast_succ`)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: nothing in this file uses `pos_of_ne-zero`, `suc-ne-zero`, `two`: take them off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:35:23: warning: `fst_path` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 52 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 161
+    },
+    "Fin-343": {
+      "source": "3cab6d2f741d147ef4b97006cbd40a5c2566374fa7e45cf53246a6aa2510e8d8",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:344:20: TypeMismatch: expected type `i ≡ j`, but this has type `i ≡ i` (in `Fin-one_prop`)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: `pos_of_ne-zero` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 56 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 164
+    },
+    "Fin-349": {
+      "source": "784d839c99eb1167352ea127161766ce160f64aa5567ef1d01e46179d3d36959",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:350:22: TypeMismatch: in `forall_Fin-one`: expected type `((i : Fin one) → P i) ↔ P (Fin.zero 0)`, but this has type `◌≡◌ {?ℓ0} {A = ?0 P} (?1 P) (?1 P)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 350:22), `?1` is the implicit argument {a} of `refl` (introduced at 350:22), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 350:22)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: `pos_of_ne-zero` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 58 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 165
+    },
+    "Fin-368": {
+      "source": "76356c443ac0fb13d6fbdfe031e336c2286308193ce5b5835a287312d2bcaf65",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:369:22: TypeMismatch: in `exists_Fin-one`: expected type `((x : Fin one) × P x) ↔ P (Fin.zero 0)`, but this has type `◌≡◌ {?ℓ0} {A = ?0 P} (?1 P) (?1 P)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 369:22), `?1` is the implicit argument {a} of `refl` (introduced at 369:22), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 369:22)\nsrc/Lib.antt:26:30: warning: nothing in this file uses `∥∥₁_elim`, `∥∥₁_prop`, `∨₁_prop`, `◌∨₁◌`: take them off the `use` line\nsrc/Lib.antt:27:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:31:70: warning: nothing in this file uses `mod-eq_of_lt`, `mod-lt`, `mod_self`: take them off the `use` line\nsrc/Lib.antt:32:27: warning: `pos_of_ne-zero` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:33:24: warning: `◌%◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 60 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 165
+    },
+    "Fin-406": {
+      "source": "29bed6a1b8cba1a2be54eb168a3eeea5c0c32e2a2edcd681a1404a7f368c26fd",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:408:31: TypeMismatch: expected type `of_nat n nz x.0 ≡ x`, but this has type `of_nat n nz x.0 ≡ of_nat n nz x.0` (in `of_nat-val-eq_self`)\nsrc/Lib.antt:31:70: warning: `mod-eq_of_lt` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 66 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 170
+    },
+    "List-65": {
+      "source": "c2f25cd2f63b7d2e93a32b8a086db76a70ea57e86cc43c379d468a058f825204",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:67:30: TypeMismatch: in `length-append`: expected type `length (x ∷ xs ++ t) ≡ length (x ∷ xs) + length t`, but this has type `length (x ∷ xs ++ t) ≡ length (x ∷ xs ++ t)`\n  `omega` may prove what is wanted; `omega h` also reads a term `h`\nsrc/Lib.antt:7:26: warning: nothing in this file uses `min`, `suc-le-suc`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:5: warning: nothing in this file uses `add-suc`, `add-zero`, `le_of_suc-le-suc`, `le_refl`, `min-eq_left`, `min-zero`, `not-suc-le-zero`, `sub-zero`: take them off the `use` line\nsrc/Lib.antt:11:5: warning: nothing in this file uses `suc-add`, `suc-min-suc`, `suc-sub-suc`, `suc_inj`, `zero-lt-suc`, `zero-min`: take them off the `use` line\nsrc/Lib.antt:12:5: warning: `zero-sub` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:5: warning: nothing in this file uses `reverse_aux`, `zip_with`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses",
+      "ms": 642
+    },
+    "List-69": {
+      "source": "3f8be98647583d0c4c90836a0c168b7c0ecdd79e7cb495bf1cc5efc4c3304a91",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:72:34: TypeMismatch: in `length-take`: as printed, the two types differ only where one has `min (suc i) (length (x ∷ xs))`\n  (expected), right after `length (take (suc i) (x ∷ xs)) ≡`, and the other has `length (take (suc i) (x ∷ xs))` (found)\n  `omega` may prove what is wanted; `omega h` also reads a term `h`\n  expected type `length (take (suc i) (x ∷ xs)) ≡ min (suc i) (length (x ∷ xs))`, but this has type `length (take (suc i) (x ∷ xs)) ≡ length (take (suc i) (x ∷ xs))`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:5: warning: nothing in this file uses `add-suc`, `add-zero`, `le_of_suc-le-suc`, `le_refl`, `min-eq_left`, `not-suc-le-zero`, `sub-zero`: take them off the `use` line\nsrc/Lib.antt:11:14: warning: nothing in this file uses `suc-min-suc`, `suc-sub-suc`, `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:12:5: warning: `zero-sub` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse`, `reverse-con",
+      "ms": 628
+    },
+    "List-74": {
+      "source": "28c29d7531d294aa8e253baeb6ee3c46d385abe0adfac953e8362a7adf84fe21",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:75:29: TypeMismatch: expected type `length (take i l) ≡ i`, but this has type `length (take i l) ≡ length (take i l)` (in `length-take_of_le`)\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:5: warning: nothing in this file uses `add-suc`, `add-zero`, `le_of_suc-le-suc`, `le_refl`, `min-eq_left`, `not-suc-le-zero`, `sub-zero`: take them off the `use` line\nsrc/Lib.antt:11:40: warning: nothing in this file uses `suc-sub-suc`, `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:12:5: warning: `zero-sub` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:5: warning: nothing in this file uses `reverse_aux`, `zip_with`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: nothing in this file uses 4 more name(s) that `use` lines bring in, from",
+      "ms": 628
+    },
+    "List-77": {
+      "source": "24425877fa2573e9814a4472ddee9e711460f4b768dcde883926e009a4c74038",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:80:34: TypeMismatch: in `length-drop`: as printed, the two types differ only where one has `length (x ∷ xs) - suc i` (expected), right after `length (drop (suc i) (x ∷ xs)) ≡`\n  and the other has `length (drop (suc i) (x ∷ xs))` (found)\n  `omega` may prove what is wanted; `omega h` also reads a term `h`\n  expected type `length (drop (suc i) (x ∷ xs)) ≡ length (x ∷ xs) - suc i`, but this has type `length (drop (suc i) (x ∷ xs)) ≡ length (drop (suc i) (x ∷ xs))`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:5: warning: nothing in this file uses `add-suc`, `add-zero`, `le_of_suc-le-suc`, `le_refl`, `not-suc-le-zero`: take them off the `use` line\nsrc/Lib.antt:11:40: warning: nothing in this file uses `suc-sub-suc`, `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:5: warning: nothing in this file uses `reverse_aux`, `zip_with`: take them off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this ",
+      "ms": 633
+    },
+    "List-92": {
+      "source": "aacdf805f2af8cd93d510f4aa9828e02b46f9e089ef68b6c059ce7e0a7acda7f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:94:35: TypeMismatch: in `length-reverse_aux`: as printed, the two types differ only where one has `length (x ∷ xs) + length r`\n  (expected), right after `length (reverse_aux (x ∷ xs) r) ≡`, and the other has `length (reverse_aux (x ∷ xs) r)` (found)\n  `omega` may prove what is wanted; `omega h` also reads a term `h`\n  expected type `length (reverse_aux (x ∷ xs) r) ≡ length (x ∷ xs) + length r`, but this has type `length (reverse_aux (x ∷ xs) r) ≡ length (reverse_aux (x ∷ xs) r)`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:5: warning: nothing in this file uses `add-suc`, `add-zero`, `le_of_suc-le-suc`, `le_refl`, `not-suc-le-zero`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: no",
+      "ms": 640
+    },
+    "List-99": {
+      "source": "72eb46ac9e72bbb9b39497c82e18427225c270d4f7a19ba36a6a59f88b719ebc",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:100:22: TypeMismatch: expected type `length (reverse l) ≡ length l`, but this has type `length (reverse l) ≡ length (reverse l)` (in `length-reverse`)\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:14: warning: nothing in this file uses `add-zero`, `le_of_suc-le-suc`, `le_refl`, `not-suc-le-zero`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: nothing in this file uses 3 more name(s) that `use` lines bring in, from here on (`antt report` has each, under `unused_",
+      "ms": 633
+    },
+    "List-117": {
+      "source": "30a4c7491739349e48704b254d34e94620258f79fb6ccbd81eb51b587531f8c8",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:120:46: TypeMismatch: expected type `take (suc i) (x ∷ xs) ≡ x ∷ xs`, but this has type `take (suc i) (x ∷ xs) ≡ take (suc i) (x ∷ xs)` (in `take_of_length-le`)\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:24: warning: nothing in this file uses `le_of_suc-le-suc`, `le_refl`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: nothing in this file uses 2 more name(s) that `use` lines bring in, from here on (`antt report` has each, under `unused_use`)\nsrc/Lib.antt: 1",
+      "ms": 641
+    },
+    "List-123": {
+      "source": "653d7e19790dd1e4e13399fc9d7a792e26acfab7f833453aa451fc0d1b39cac7",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:126:46: TypeMismatch: expected type `drop (suc i) (x ∷ xs) ≡ []`, but this has type `drop (suc i) (x ∷ xs) ≡ drop (suc i) (x ∷ xs)` (in `drop_of_length-le`)\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:10:42: warning: `le_refl` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: nothing in this file uses 2 more name(s) that `use` lines bring in, from here on (`antt report` has each, under `unused_use`)\nsrc/Lib.antt: 2",
+      "ms": 622
+    },
+    "List-134": {
+      "source": "4b6840e1129d4044c46a071f974db1fe90ff924a46bc96a92775d79116f243b6",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:138:40: TypeMismatch: in `take-take`: as printed, the two types first differ where one has `min (suc m) (suc n)` (expected), right after `take (suc m) (take (suc n) (x ∷ xs)) ≡ take (`\n  and the other has `suc m` (found)\n  `min` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `take (suc m) (take (suc n) (x ∷ xs)) ≡ take (min (suc m) (suc n)) (x ∷ xs)`\n  but this has type `take (suc m) (take (suc n) (x ∷ xs)) ≡ take (suc m) (take (suc n) (x ∷ xs))`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `",
+      "ms": 637
+    },
+    "List-141": {
+      "source": "5c9d73542d0a4584dbf7bba5f9058f0e53939f86ca516f0708d3c7ba5b5fe7f9",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:144:34: TypeMismatch: in `drop-drop`: as printed, the two types differ only where one has `drop (suc n + m) (x ∷ xs)` (expected), right after `drop m (drop (suc n) (x ∷ xs)) ≡`\n  and the other has `drop m (drop (suc n) (x ∷ xs))` (found)\n  `◌+◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `drop m (drop (suc n) (x ∷ xs)) ≡ drop (suc n + m) (x ∷ xs)`, but this has type `drop m (drop (suc n) (x ∷ xs)) ≡ drop m (drop (suc n) (x ∷ xs))`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_",
+      "ms": 636
+    },
+    "List-146": {
+      "source": "21dd3224a5eb73f7fab755f8cb4c4d865195c1bfb10c742de6cb37c32890e1e7",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:149:33: TypeMismatch: in `take-add`: as printed, the two types differ only where one has `take (suc n) (x ∷ xs) ++ take m (drop (suc n) (x ∷ xs))`\n  (expected), right after `take (suc n + m) (x ∷ xs) ≡`, and the other has `take (suc n + m) (x ∷ xs)` (found)\n  `◌+◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `take (suc n + m) (x ∷ xs) ≡ take (suc n) (x ∷ xs) ++ take m (drop (suc n) (x ∷ xs))`, but this has type `take (suc n + m) (x ∷ xs) ≡ take (suc n + m) (x ∷ xs)`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file use",
+      "ms": 641
+    },
+    "List-152": {
+      "source": "f0764118829c166ef3c63b4e9115b67329d39fac4de726d0009e0eace8a0d763",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:156:40: TypeMismatch: in `drop-take`: as printed, the two types differ only where one has `take (suc n - suc m) (drop (suc m) (x ∷ xs))`\n  (expected), right after `drop (suc m) (take (suc n) (x ∷ xs)) ≡`, and the other has `drop (suc m) (take (suc n) (x ∷ xs))` (found)\n  `◌-◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `drop (suc m) (take (suc n) (x ∷ xs)) ≡ take (suc n - suc m) (drop (suc m) (x ∷ xs))`\n  but this has type `drop (suc m) (take (suc n) (x ∷ xs)) ≡ drop (suc m) (take (suc n) (x ∷ xs))`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5",
+      "ms": 638
+    },
+    "List-159": {
+      "source": "3a17c65479ab62cba0bb65cda23ab52d53434af8bdcefdf014f23f3d23f95646",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:163:36: TypeMismatch: in `take-append`: as printed, the two types differ only where one has `take (suc n) (x ∷ xs) ++ take (suc n - length (x ∷ xs)) t`\n  (expected), right after `take (suc n) (x ∷ xs ++ t) ≡`, and the other has `take (suc n) (x ∷ xs ++ t)` (found)\n  `◌-◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `take (suc n) (x ∷ xs ++ t) ≡ take (suc n) (x ∷ xs) ++ take (suc n - length (x ∷ xs)) t`, but this has type `take (suc n) (x ∷ xs ++ t) ≡ take (suc n) (x ∷ xs ++ t)`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in t",
+      "ms": 655
+    },
+    "List-167": {
+      "source": "81fab3ce9da672952adaa980c59b3a8f398cff21bbb1881dfffb7a35d8f432fd",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:171:36: TypeMismatch: in `drop-append`: as printed, the two types differ only where one has `drop (suc n) (x ∷ xs) ++ drop (suc n - length (x ∷ xs)) t`\n  (expected), right after `drop (suc n) (x ∷ xs ++ t) ≡`, and the other has `drop (suc n) (x ∷ xs ++ t)` (found)\n  `◌-◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `drop (suc n) (x ∷ xs ++ t) ≡ drop (suc n) (x ∷ xs) ++ drop (suc n - length (x ∷ xs)) t`, but this has type `drop (suc n) (x ∷ xs ++ t) ≡ drop (suc n) (x ∷ xs ++ t)`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in t",
+      "ms": 641
+    },
+    "List-174": {
+      "source": "c65e2b99f941058ef1ffefc44fb2bd221ce440a939cb811d33aee9b3c024398d",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:177:44: TypeMismatch: in `take-append_of_le`: expected type `take (suc n) (x ∷ xs ++ t) ≡ take (suc n) (x ∷ xs)`, but this has type `take (suc n) (x ∷ xs ++ t) ≡ take (suc n) (x ∷ xs ++ t)`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:22:35: warning: nothing in this file uses 1 more name(s) that `use` lines bring in, from here on (`antt report` has eac",
+      "ms": 640
+    },
+    "List-180": {
+      "source": "1c31cd6fb74820b43ccdf9ed1d5778f012174801d46fd1c5d0cf2d9106a61414",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:183:44: TypeMismatch: in `drop-append_of_le`: as printed, the two types differ only where one has `drop (suc n) (x ∷ xs) ++ t`\n  (expected), right after `drop (suc n) (x ∷ xs ++ t) ≡`, and the other has `drop (suc n) (x ∷ xs ++ t)` (found)\n  expected type `drop (suc n) (x ∷ xs ++ t) ≡ drop (suc n) (x ∷ xs) ++ t`, but this has type `drop (suc n) (x ∷ xs ++ t) ≡ drop (suc n) (x ∷ xs ++ t)`\nsrc/Lib.antt:7:36: warning: nothing in this file uses `suc-le-suc`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought ",
+      "ms": 638
+    },
+    "List-194": {
+      "source": "eb8307376267dc97c8f7c0eafe71021b387e144c432630bb526d6e892c40fd3b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:198:35: TypeMismatch: in `take-suc`: as printed, the two types differ only where one has `take (suc j) (x ∷ xs) ++ get_or (x ∷ xs) (suc j) d ∷ []`\n  (expected), right after `take (suc (suc j)) (x ∷ xs) ≡`, and the other has `take (suc (suc j)) (x ∷ xs)` (found)\n  expected type `take (suc (suc j)) (x ∷ xs) ≡ take (suc j) (x ∷ xs) ++ get_or (x ∷ xs) (suc j) d ∷ []`, but this has type `take (suc (suc j)) (x ∷ xs) ≡ take (suc (suc j)) (x ∷ xs)`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it of",
+      "ms": 650
+    },
+    "List-200": {
+      "source": "6fafd309a74a79b16720e684cff19e06be1c8be739f0afc8e2a389d11cc35104",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:204:46: TypeMismatch: in `drop-eq-get_or-cons`: as printed, the two types differ only where one has `get_or (x ∷ xs) (suc j) d ∷ drop (suc (suc j)) (x ∷ xs)`\n  (expected), right after `drop (suc j) (x ∷ xs) ≡`, and the other has `drop (suc j) (x ∷ xs)` (found)\n  expected type `drop (suc j) (x ∷ xs) ≡ get_or (x ∷ xs) (suc j) d ∷ drop (suc (suc j)) (x ∷ xs)`, but this has type `drop (suc j) (x ∷ xs) ≡ drop (suc j) (x ∷ xs)`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsr",
+      "ms": 655
+    },
+    "List-219": {
+      "source": "e39a2f5f14bfc8172ac0ab108bbf9f3bc35fbf34096d673b7e3c1cf2b469679c",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:223:50: TypeMismatch: in `get_elem?-eq-get_or`: as printed, the two types differ only where one has `some (get_or (x ∷ xs) (suc n) d)`\n  (expected), right after `get_elem? (x ∷ xs) (suc n) ≡`, and the other has `get_elem? (x ∷ xs) (suc n)` (found)\n  expected type `get_elem? (x ∷ xs) (suc n) ≡ some (get_or (x ∷ xs) (suc n) d)`, but this has type `get_elem? (x ∷ xs) (suc n) ≡ get_elem? (x ∷ xs) (suc n)`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warn",
+      "ms": 653
+    },
+    "List-225": {
+      "source": "612efd306e7b3940af890d0e9408e17b1558cd7a7015ce586be0c0cc2d36c03c",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:228:46: TypeMismatch: expected type `get_elem? (x ∷ xs) (suc n) ≡ none`, but this has type `get_elem? (x ∷ xs) (suc n) ≡ get_elem? (x ∷ xs) (suc n)` (in `get_elem?-eq-none`)\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:22:35: warning: nothing in this file uses 1 more name(s) that `use` lines bring in, from here on (`antt report` has ea",
+      "ms": 647
+    },
+    "List-230": {
+      "source": "620ad2d1312f847f77d82a53e1f20c43ef08c096ca66b39cee605db3575fd05f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:234:42: TypeMismatch: in `get_or-append`: as printed, the two types differ only where one has `xs` (expected), right after `get_or (x ∷ xs ++ t) (suc n) d ≡ get_or (x ∷`\n  and the other has `xs ++ t` (found)\n  expected type `get_or (x ∷ xs ++ t) (suc n) d ≡ get_or (x ∷ xs) (suc n) d`, but this has type `get_or (x ∷ xs ++ t) (suc n) d ≡ get_or (x ∷ xs ++ t) (suc n) d`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought in h",
+      "ms": 646
+    },
+    "List-236": {
+      "source": "4c2d0aabff99f92f017e1c476e9a7444433ff5fc676ecb354f78225ec7c57a51",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:241:48: TypeMismatch: in `get_or-append_right`: as printed, the two types differ only where one has `get_or t (suc n - length (x ∷ xs)) d`\n  (expected), right after `get_or (x ∷ xs ++ t) (suc n) d ≡`, and the other has `get_or (x ∷ xs ++ t) (suc n) d` (found)\n  `◌-◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `get_or (x ∷ xs ++ t) (suc n) d ≡ get_or t (suc n - length (x ∷ xs)) d`, but this has type `get_or (x ∷ xs ++ t) (suc n) d ≡ get_or (x ∷ xs ++ t) (suc n) d`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing i",
+      "ms": 652
+    },
+    "List-245": {
+      "source": "3b59bac891d0e2a8daf889304b6b9af561b75bfd3bd9ecf40d2db3b0001f1601",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:250:46: TypeMismatch: in `get_or-take`: as printed, the two types differ only where one has `x ∷ xs` (expected), right after `get_or (take (suc n) (x ∷ xs)) (suc i) d ≡ get_or (`\n  and the other has `take (suc n) (x ∷ xs)` (found)\n  expected type `get_or (take (suc n) (x ∷ xs)) (suc i) d ≡ get_or (x ∷ xs) (suc i) d`\n  but this has type `get_or (take (suc n) (x ∷ xs)) (suc i) d ≡ get_or (take (suc n) (x ∷ xs)) (suc i) d`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/",
+      "ms": 647
+    },
+    "List-252": {
+      "source": "99274058ba5daa2f5aaaf6bad73505542d6c20f691788f64099bb51df5cc78bf",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:256:38: TypeMismatch: in `get_or-drop`: as printed, the two types first differ where one has `x ∷ xs` (expected), right after `get_or (drop (suc n) (x ∷ xs)) i d ≡ get_or (`\n  and the other has `drop (suc n) (x ∷ xs)` (found)\n  `◌+◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `get_or (drop (suc n) (x ∷ xs)) i d ≡ get_or (x ∷ xs) (suc n + i) d`, but this has type `get_or (drop (suc n) (x ∷ xs)) i d ≡ get_or (drop (suc n) (x ∷ xs)) i d`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_",
+      "ms": 646
+    },
+    "List-259": {
+      "source": "7cc3d52644026236ac91df43d57f3c50ce239cd7472ae32c8fac6a47459b0ae3",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:263:48: TypeMismatch: in `get_or-replicate`: as printed, the two types differ only where one has `a` (expected), right after `get_or (replicate (suc n) a) (suc i) d ≡`\n  and the other has `get_or (replicate (suc n) a) (suc i) d` (found)\n  expected type `get_or (replicate (suc n) a) (suc i) d ≡ a`, but this has type `get_or (replicate (suc n) a) (suc i) d ≡ get_or (replicate (suc n) a) (suc i) d`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `mem-cons_self`, `not-mem-nil`, `reverse-cons`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `",
+      "ms": 651
+    },
+    "List-265": {
+      "source": "845d7e3774e803346cc0bd9fe875bec4b77009b0ec6fce832c337ddb43acfc22",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:269:35: TypeMismatch: in `get_or-reverse`: as printed, the two types first differ where one has `x ∷ xs` (expected), right after `get_or (reverse (x ∷ xs)) i d ≡ get_or (`\n  and the other has `reverse (x ∷ xs)` (found)\n  `◌-◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\n  expected type `get_or (reverse (x ∷ xs)) i d ≡ get_or (x ∷ xs) (length (x ∷ xs) - 1 - i) d`, but this has type `get_or (reverse (x ∷ xs)) i d ≡ get_or (reverse (x ∷ xs)) i d`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Mem`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, ",
+      "ms": 654
+    },
+    "List-273": {
+      "source": "a72d38dfdc5763880d899a54c72141779f2aa7c8c2ab83b8b8a59e4d4a022ad3",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:276:41: TypeMismatch: in `get_or-mem`: expected type `Mem (get_or (x ∷ xs) (suc n) d) (x ∷ xs)`, but this has type `◌≡◌ {?ℓ0} {A = ?0 A x xs d n h} (?1 A x xs d n h) (?1 A x xs d n h)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 276:41), `?1` is the implicit argument {a} of `refl` (introduced at 276:41), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 276:41)\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: nothing in this file uses `mem-append_right`, `mem-cons_of_mem`, `not-mem-nil`: take them off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥₁_map`, `∥∥₁_prop`, `◌≢◌`: take them off the `use` line\nsrc/Lib.antt:19:5: warning: `std.Logic.Or` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warni",
+      "ms": 657
+    },
+    "List-278": {
+      "source": "d7071dd2f13b87a1101f9d39f13b4280d17cbe32301bacf2675079f7ce5f4bf7",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:281:32: TypeMismatch: in `get_or_of_mem`: expected type `∥◌∥₁ {ℓ} ((x' : ℕ) × x' < length (x ∷ xs) × get_or (x ∷ xs) x' d ≡ a)`\n  but this has type `◌≡◌ {?ℓ0} {A = ?0 A x xs d m} (?1 A x xs d m) (?1 A x xs d m)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 281:32), `?1` is the implicit argument {a} of `refl` (introduced at 281:32), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 281:32); `a` is not in scope here, so what is shown does not paste back as it stands; if its clause passes it over on the left, as `_` or an implicit argument, name it there first: `{name = …}`\nsrc/Lib.antt:7:36: warning: `suc-le-suc` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: nothing in this file uses `suc_inj`, `zero-lt-suc`: take them off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Perm`, `eq-or-mem_of_mem-cons`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: `mem-append_right` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:20: warning: nothing in this file uses `∥∥",
+      "ms": 649
+    },
+    "List-285": {
+      "source": "0b65a8c91cc7c624f0b4b8e30e7541f7cac7ab62ad10ebd9af7f05f681feef78",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:286:31: TypeMismatch: in `mem_of_mem-take`: expected type `Mem a l`, but this has type `◌≡◌ {?ℓ0} {A = ?0 A a n l m} (?1 A a n l m) (?1 A a n l m)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 286:31), `?1` is the implicit argument {a} of `refl` (introduced at 286:31), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 286:31)\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: `suc_inj` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Perm`, `map`, `mem-append_left`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: `mem-append_right` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:44: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:22:35: warning: `subst` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 47 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (n",
+      "ms": 567
+    },
+    "List-288": {
+      "source": "b72a667f7446a343f0faaae224b79aca75b2d6cc24d3ed226149528f0ab785b1",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:289:31: TypeMismatch: in `mem_of_mem-drop`: expected type `Mem a l`, but this has type `◌≡◌ {?ℓ0} {A = ?0 A a n l m} (?1 A a n l m) (?1 A a n l m)`\n  this proves an equation, and none is wanted here\n  here `?0` is the implicit argument {A} of `refl` (introduced at 289:31), `?1` is the implicit argument {a} of `refl` (introduced at 289:31), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 289:31)\nsrc/Lib.antt:8:24: warning: nothing in this file uses `from_ℕ`, `from_ℕ-to_ℕ`, `to_ℕ`: take them off the `use` line\nsrc/Lib.antt:11:53: warning: `suc_inj` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:13:5: warning: `std.List as L` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:15:5: warning: nothing in this file uses `IsPrefix`, `Perm`, `map`: take them off the `use` line\nsrc/Lib.antt:16:5: warning: `mem-append_right` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:17:18: warning: `zip_with` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:18:44: warning: `◌≢◌` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt:20:5: warning: `std.Nat as M` is brought in here and nothing in this file uses it: take it off the `use` line\nsrc/Lib.antt: 48 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 525 of the kernel item(s) this session admitted\n",
+      "ms": 567
+    }
+  }
+}

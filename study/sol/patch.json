@@ -1,0 +1,12 @@
+{
+  "Nat-239": "Σ_prop_path (λ k. le_prop) p",
+  "Fin-281": "let p = Fin-val_path {n = suc n} {i = last n} {j = last n} (sym e) in ap (λ q. subst motive q l) (Fin-set (suc n) (last n) (last n) p refl) ∙ (search subst_refl)",
+  "Fin-289": "let p = Fin-val_path {n = suc n} {i = cast_succ i} {j = cast_succ i} refl in ap (λ q. subst motive q (c i)) (Fin-set (suc n) (cast_succ i) (cast_succ i) p refl) ∙ (search subst_refl)",
+  "Fin-406": "Fin-val_path {n = n} {i = of_nat n nz x.0} {j = x} (search (mod-eq_of_lt, x.1))",
+  "List-74": "length-take i l ∙ first_of (search min-eq_left, omega, grind)",
+  "List-265": "rw (reverse-cons x xs) (let f : (j : ℕ) → length xs - i ≡ j → get_or (reverse xs ++ [ x ]) i d ≡ get_or (x ∷ xs) j d = elim [ zero ↦ λ e. let z : i - length (reverse xs) ≡ zero = omega (length-reverse xs) in get_or-append_right (reverse xs) [ x ] d i (omega (length-reverse xs)) ∙ ap (λ k. get_or [ x ] k d) z | suc k ↦ λ e. let z : length xs - 1 - i ≡ k = omega e in get_or-append (reverse xs) [ x ] d i (omega (length-reverse xs)) ∙ get_or-reverse xs i d (omega e) ∙ ap (λ j. get_or xs j d) z ] in let z : length xs - i ≡ length (x ∷ xs) - 1 - i = omega in f (length xs - i) refl ∙ ap (λ j. get_or (x ∷ xs) j d) z)",
+  "List-273": "search (mem-cons_of_mem, get_or-mem xs d (le_of_suc-le-suc h))",
+  "List-278": "Or.elim ∥∥₁_prop (eq-or-mem_of_mem-cons m) (λ e. ∣ (zero, zero-lt-suc (length xs), cc) ∣₁) (λ h. ∥∥₁_map (λ w. (suc w.0, suc-le-suc w.1, w.2)) (get_or_of_mem xs d h))",
+  "List-285": "subst (Mem a) (take-append-drop n l) (search (mem-append_left, m))",
+  "List-288": "subst (Mem a) (take-append-drop n l) (search (mem-append_right, m))"
+}

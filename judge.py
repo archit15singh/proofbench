@@ -49,8 +49,8 @@ def permitted(term):
     )
 
 
-def check(template, term, timeout=20):
-    if not permitted(term):
+def check(template, term, timeout=20, validator=permitted):
+    if not validator(term):
         return {"status": "invalid"}
     source = template.replace("HOLE", term)
     row = {"source": sha(source.encode())}

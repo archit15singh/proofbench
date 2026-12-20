@@ -1,0 +1,57 @@
+{
+  "astra/retry/List-285": {
+    "expression": "subst (λ r. Mem a r) (take-append-drop n l) ((mem-append_left (drop n l) m))",
+    "source": "adfc523ff3f28d9aec059025ada72bf9edd4d0d46c6389b7547ca6b407d5f0c5",
+    "status": "pass"
+  },
+  "astra/retry/List-288": {
+    "expression": "subst (λ r. Mem a r) (take-append-drop n l) ((mem-append_right (take n l) m))",
+    "source": "5b6ae45ca0659d81d7d92fae4b0cd356b6fa98e22c45fdd4adc3858b3705b3a5",
+    "status": "pass"
+  },
+  "sol/first/Nat-239": {
+    "expression": "(Σ_prop_path (λ k. le_prop) p)",
+    "source": "1c76bb15a327417b9286cada5ec76e07d69c4d5a35118e55a7138c64bacd7e90",
+    "status": "pass"
+  },
+  "sol/first/Fin-281": {
+    "expression": "let p = Fin-val_path {n = suc n} {i = last n} {j = last n} (sym e) in ap (λ q. subst motive q l) (Fin-set (suc n) (last n) (last n) p refl) ∙ (subst_refl motive l)",
+    "source": "2e1fc62268c2cbe6a691c63c579744f1bf5569c3ffac13a5eeb46bb6388e3dc1",
+    "status": "pass"
+  },
+  "sol/first/Fin-289": {
+    "expression": "let p = Fin-val_path {n = suc n} {i = cast_succ i} {j = cast_succ i} refl in ap (λ q. subst motive q (c i)) (Fin-set (suc n) (cast_succ i) (cast_succ i) p refl) ∙ (subst_refl motive (c i))",
+    "source": "d628da28b126b53939953b93ed3f5b4f88ee21d2ab582d15a5d0c4e5f3093c03",
+    "status": "pass"
+  },
+  "sol/first/Fin-406": {
+    "expression": "Fin-val_path {n = n} {i = of_nat n nz x.0} {j = x} ((mod-eq_of_lt x.1))",
+    "source": "4f82a2ae44aec0347ddfb6dcb318e1abe308fba4b2936fac0deb66a6f2b2b698",
+    "status": "pass"
+  },
+  "sol/first/List-74": {
+    "expression": "length-take i l ∙ (min-eq_left h)",
+    "source": "6ffe2a13929041979b37f3e8b5d808245ea0d6d33b9b2c8d3b2d14f13c7a553c",
+    "status": "pass"
+  },
+  "sol/first/List-273": {
+    "expression": "(mem-cons_of_mem (get_or-mem xs d (le_of_suc-le-suc h)))",
+    "source": "255cc742f03774ecc4a51425f1b709237b8317282f37d9059b8bae5c23a3ef67",
+    "status": "refused"
+  },
+  "sol/first/List-278": {
+    "expression": "Or.elim ∥∥₁_prop (eq-or-mem_of_mem-cons m) (λ e. ∣ (zero, zero-lt-suc (length xs), (sym e)) ∣₁) (λ h. ∥∥₁_map (λ w. (suc w.0, suc-le-suc w.1, w.2)) (get_or_of_mem xs d h))",
+    "source": "be05895d10f69421b6cc4369325f78ffe6a4706a4dce3679b0cca8a1a7662b3f",
+    "status": "refused"
+  },
+  "sol/first/List-285": {
+    "expression": "subst (Mem a) (take-append-drop n l) ((mem-append_left m))",
+    "source": "be52d2ae2569889d7fcc45225cc7e4811ec518e620c0abf6519879b1eb7d7ebd",
+    "status": "refused"
+  },
+  "sol/first/List-288": {
+    "expression": "subst (Mem a) (take-append-drop n l) ((mem-append_right m))",
+    "source": "78ce00f377eddf63b0e7b0fefa3f1ed36fe9a72d8e102d6eef85d12085879244",
+    "status": "refused"
+  }
+}

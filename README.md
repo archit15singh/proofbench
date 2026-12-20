@@ -2,6 +2,10 @@
 
 Can a coding agent repair a proof while the theorem stays fixed?
 
+**Study 2** compares three models on [100 upstream proof tasks](study/README.md). Read the [findings](study/REPORT.md), [leaderboard](study/leaderboard.md) or [paired results](study/paired.csv). Run `python3 -m study.replay` after setup to verify all 900 study outcomes.
+
+## Original pilot
+
 ProofBench checks single-expression submissions with **AnTT**, the proof assistant shipped with [Rattle](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56). Every task has a checked reference answer and a rejected control. For repairs we also check the old proof against the old dependency.
 
 **35 tasks · 80 control checks · Python standard library · Apache-2.0**
