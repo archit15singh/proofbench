@@ -1,0 +1,303 @@
+{
+  "suite": "d53451978b8d568a94596ab1d0773303b326b7f74be09f3493bd7dbf9065deb0",
+  "tool": {
+    "rattle": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+    "binary": "59c8a6c8d6f46bb50d8fde8a657619f7a9a3261ffe7410c1378cd3f3de4caa56",
+    "flags": [
+      "check",
+      "--no-cache",
+      "--no-advice",
+      "-j",
+      "1",
+      "src/Lib.antt"
+    ],
+    "extensions": [
+      "nat"
+    ]
+  },
+  "previous": false,
+  "answers": {
+    "put-size": "ap suc (law xs i v)",
+    "fill-size": "ap suc (law i v)",
+    "split": "ap (cons x) (law i xs)",
+    "prefix-full": "ap (cons x) (law xs)",
+    "skip-full": "law xs",
+    "prefix-left": "ap (cons x) (law xs ys)",
+    "skip-left": "law xs ys",
+    "append-empty": "ap (cons x) (law xs)",
+    "append-assoc": "ap (cons x) (law xs ys zs)",
+    "read-fill": "law i v",
+    "refund": "first_of (omega, grind)",
+    "reserve": "first_of (omega, grind)",
+    "batch": "first_of (omega, grind)",
+    "reverse-cost": "first_of (omega, grind)",
+    "budget": "first_of (omega, grind)",
+    "quota": "first_of (omega, grind)",
+    "floor": "first_of (omega, grind)",
+    "padding": "first_of (omega, grind)",
+    "headroom": "first_of (omega, grind)",
+    "offset": "first_of (omega, grind)",
+    "limit": "(0, 1, omega, omega, λ h. omega)",
+    "strict": "(1, 1, omega, omega, λ h. omega)",
+    "discount": "(10, 5, omega, omega, λ h. omega)",
+    "chunk": "(2, 9, omega, omega, λ h. omega)",
+    "window": "(7, 9, omega, refl, λ h. omega)",
+    "rounding": "(1, 1, omega, omega, λ h. omega)",
+    "retry": "(3, 6, omega, omega, λ h. omega)",
+    "capacity": "(64, 256, omega, refl, λ h. omega)",
+    "saturate": "(3, 0, omega, refl, λ h. omega)",
+    "units": "(1, 1000, omega, refl, λ h. omega)",
+    "room": "first_of (omega, grind (add-mul, mul-le-mul_right), let h : (place + 1) * size ≤ half * size = first_of (mul-le-mul_right size below, mul-le-mul_right below size, mul-le-mul_right below, mul-le-mul_right (place + 1) half size omega, mul-le-mul_right size (place + 1) half omega, search mul-le-mul_right) in first_of (omega h, grind (add-mul, h)))",
+    "front": "first_of (rw (drop-take, take-take, min-eq_left omega) refl, rw (drop-take, take-take) (grind min-eq_left), simp (drop-take, take-take) (grind min-eq_left), grind (drop-take, take-take, min-eq_left))",
+    "rest": "first_of (rw (drop-drop, add-mul) refl, simp (drop-drop, add-mul) grind, grind (drop-drop, add-mul))",
+    "whole": "first_of (rw zero-mul (take_of_length-le short), rw zero-mul (search take_of_length-le), simp zero-mul (grind take_of_length-le), grind (zero-mul, take_of_length-le))",
+    "lookup": "first_of (grind (get_or-take, get_or-drop, mod-lt, div-add-mod'), let h : i % s < s = first_of (mod-lt i pos, mod-lt i s pos, grind mod-lt) in rw (get_or-take h, get_or-drop) (grind div-add-mod'), simp (get_or-take, get_or-drop, mod-lt, div-add-mod') grind)"
+  },
+  "rows": {
+    "put-size": {
+      "source": "725400d19dc5bd91a38e12fadfd931a8ea2a38dc3dd4bf0856894c8656b8ef89",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:29: warning: nothing in this file uses `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "fill-size": {
+      "source": "c39425253f98ca460d221353ea975bb25bea89e4bceb4daf03c7b1c8adf9822b",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:29: warning: nothing in this file uses `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "split": {
+      "source": "d0345f158b217999cd2ba57703bc81a65e97fe20d9e8b4287b4f2e12a73d38cf",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:29: warning: nothing in this file uses `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "prefix-full": {
+      "source": "5fb38c1a9e190e562b697fa909f74c8c83bf42b6ad0d29fc0f90585f23d0474b",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:29: warning: nothing in this file uses `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "skip-full": {
+      "source": "d7606ca18516e3107fc2cc97f9fcff22d2718633b19e9f98d678a8f9d70812c2",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "prefix-left": {
+      "source": "eef689bdc262f671cb22165e241fa9c91f64b793b3960c6aa03e512eac360c24",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:29: warning: nothing in this file uses `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "skip-left": {
+      "source": "8eb78085db4ff111e767a9e5a45e9e494dc02d890302c93d2a38b4b355b73172",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "append-empty": {
+      "source": "0c2349d5e7ad655542549f90e56dc89cd69e100260e5702350343e433c02b8ac",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:29: warning: nothing in this file uses `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "append-assoc": {
+      "source": "411a95b1d494b3f5560d9660fd618127ef6ee98712881097ed2f85f6a0c952f8",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:29: warning: nothing in this file uses `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "read-fill": {
+      "source": "7119050b39dd243cda9c5b013f0fd112b3d9a9daa117f55ae2caac68ce51ac34",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 9 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 13 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "refund": {
+      "source": "a731b2363de0602109d425d79e04271529aeee23f553108c9aab72a6985945c9",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "reserve": {
+      "source": "7ab2bea14e60c8fa0aca9a2bae5572d2545df445a9700a93307eb735b42f20fd",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "batch": {
+      "source": "5c036cdf4db48a46f346b6ad347b7de34a9d8b03558e9d07f9fcfdd14b0274bd",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "reverse-cost": {
+      "source": "7351ff28d053e88ec8b94b3ef1b83a0f28ed8ed7600867ae5107226ee932815a",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "budget": {
+      "source": "9791490c0ff5ff77f6cca226beb012d53880198d6acbfa9c4402c205f891c513",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "quota": {
+      "source": "d31d1a6ea238f20dc84af4206510625bffbd1b269f53bee4b20b6ed6447b4f46",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:31: warning: nothing in this file uses `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "floor": {
+      "source": "1f9b6fffd94f5fff5c1dbd389ef5e65593d4d433ac8ceaedfe634c959e800b83",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "padding": {
+      "source": "a09507e4a75482706b06db19604c11d4845ebfa6c964958658299edf0d7b1639",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "headroom": {
+      "source": "089701a97dec691b0e5419c80f1b644fb2b21f109bb349985739a35af350cda0",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 53
+    },
+    "offset": {
+      "source": "7ae9e77578707dc60d9eece15deab58d06d2d124f9ede8c6e9f57cbc9fc8b8db",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "limit": {
+      "source": "fb3228190343b88e07591888d8cfb086425626edbbc23d2d29e836cd06962a33",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "strict": {
+      "source": "4e004b8eadefd3282655f84fa74d6206198f9ae163b96f34324421aef6520c1c",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "discount": {
+      "source": "4da218a17fdb794804212bf92958f675ad877199e231505643e4b1f817c6ccd1",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "chunk": {
+      "source": "9ef8d8d37df40d57224f884d01cb13bc79f8aa2156da4dfb89a4de11044a5b62",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "window": {
+      "source": "7b524b0f60168fcbd709929229a67b705fe1ade47b5cb278aa3d2588fdb13540",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "rounding": {
+      "source": "477da228ec9b6dbc1424b7ff30d0830f5a8981c4824c699d7317b9166782398b",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "retry": {
+      "source": "f07cab7df751cf5977c24f153351f7c0d2dd8445b3b363a265f8a08b2f416123",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "capacity": {
+      "source": "bfbdeac7dfcb58880c9634d436e7a4b4ae13d40736ce3a8d54ed9dac36a6362b",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "saturate": {
+      "source": "d5b9b61ae6f4e4ed61604f36c2153143cc6ec66d830d35559184d556a4cfe842",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "units": {
+      "source": "4db2a3cb5a7889ac337050546c179b3280e584d6008a4705a81c018438202407",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 4 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 4 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "room": {
+      "source": "ef2f84a598f4283f5cf3fb95690f9380157013fd84c76ed55a4cce9b07090e52",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:82: TacticRefused: `first_of` takes a list of calls of tactics, each with a list or nothing and no other argument, such as `first_of (search L, grind L')` (in `room`)\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:30: warning: nothing in this file uses `div-add-mod'`, `min-eq_left`, `mod-lt`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 657
+    },
+    "front": {
+      "source": "97d8c98576e2cd180ec36fa092cf367e330a0c1d5bd4576fa047339ffd669c4a",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:33: TacticRefused: `first_of` takes a list of calls of tactics, each with a list or nothing and no other argument, such as `first_of (search L, grind L')` (in `front`)\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 648
+    },
+    "rest": {
+      "source": "fdfd7c6179e00f10d66bc2b3162ab8382558019aa83999004470670ffac7e850",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:27: TacticRefused: `first_of` takes a list of calls of tactics, each with a list or nothing and no other argument, such as `first_of (search L, grind L')` (in `rest`)\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:39: warning: nothing in this file uses `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:30: warning: nothing in this file uses `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 656
+    },
+    "whole": {
+      "source": "0dcf197c3243f7781e8dffbf3d29686b0f2f0ce379d30eadb67c9a2d402fd2cb",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:30: TacticRefused: `first_of` takes a list of calls of tactics, each with a list or nothing and no other argument, such as `first_of (search L, grind L')` (in `whole`)\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌+◌`, `◌-◌`, `◌/◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `take-take`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 670
+    },
+    "lookup": {
+      "source": "a12d49d726761a334cf38626677c48ecc00a6fcbaa151f65dce7e3a8b6f45d2f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:89: TacticRefused: `first_of` takes a list of calls of tactics, each with a list or nothing and no other argument, such as `first_of (search L, grind L')` (in `lookup`)\nsrc/Lib.antt:1:39: warning: nothing in this file uses `◌+◌`, `◌-◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `min-eq_left`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 694
+    }
+  }
+}

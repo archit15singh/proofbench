@@ -1,0 +1,304 @@
+{
+  "suite": "d53451978b8d568a94596ab1d0773303b326b7f74be09f3493bd7dbf9065deb0",
+  "tool": {
+    "rattle": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+    "binary": "59c8a6c8d6f46bb50d8fde8a657619f7a9a3261ffe7410c1378cd3f3de4caa56",
+    "flags": [
+      "check",
+      "--no-cache",
+      "--no-advice",
+      "-j",
+      "1",
+      "src/Lib.antt"
+    ],
+    "extensions": [
+      "nat"
+    ]
+  },
+  "previous": false,
+  "answers": {
+    "put-size": "omega",
+    "fill-size": "omega",
+    "split": "omega",
+    "prefix-full": "omega",
+    "skip-full": "omega",
+    "prefix-left": "omega",
+    "skip-left": "omega",
+    "append-empty": "omega",
+    "append-assoc": "omega",
+    "read-fill": "omega",
+    "refund": "omega",
+    "reserve": "omega",
+    "batch": "omega",
+    "reverse-cost": "omega",
+    "budget": "omega",
+    "quota": "omega",
+    "floor": "omega",
+    "padding": "omega",
+    "headroom": "omega",
+    "offset": "omega",
+    "limit": "omega",
+    "strict": "omega",
+    "discount": "omega",
+    "chunk": "omega",
+    "window": "omega",
+    "rounding": "omega",
+    "retry": "omega",
+    "capacity": "omega",
+    "saturate": "omega",
+    "units": "omega",
+    "room": "omega",
+    "front": "omega",
+    "rest": "omega",
+    "whole": "omega",
+    "lookup": "omega"
+  },
+  "rows": {
+    "put-size": {
+      "source": "25932a3965eb6cf60cd0e5aefcc6c2d95273c91072cc13129e5cfc24fef12225",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:42:29: TacticRefused: in `law`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails, at `len (put xs i v)` = 1, `len xs` = 0. It read 0 hypotheses about numbers. It passed over 1 in reach that it does not read. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "fill-size": {
+      "source": "368422defae4a59c6de973734dfcc71942f0edf6343faffe39078962a6ce2db2",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:17: TacticRefused: in `law`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails, at `len (fill i v)` = 1, `i` = 0. These values may be no real counterexample: `omega` takes `len (fill i v)` for a number of its own, and may not know how it depends on `i`. It read 0 hypotheses about numbers. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "split": {
+      "source": "9b3b717db42d0e929398da8fbc13e50d3b273545f7bcc1bdf4dbad24d969f948",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:42:27: TacticRefused: in `law`: `omega` does not read the goal: it is a path with its ends in `Seq`, and not between native numbers. The goal is `join (prefix (suc i) (cons x xs)) (skip (suc i) (cons x xs)) ≡ cons x xs`.\n  `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "prefix-full": {
+      "source": "9e49394700f25ca721dc68a6de146171ebb306ad701a98813ac1950b19b77a1f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:19: TacticRefused: in `law`: `omega` does not read the goal: it is a path with its ends in `Seq`, and not between native numbers. The goal is `prefix (len (cons x xs)) (cons x xs) ≡ cons x xs`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "skip-full": {
+      "source": "f57bf8aac908a6584de4d78889aecb003d50fc4392cea83813fb1e4ebb5e6782",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:19: TacticRefused: in `law`: `omega` does not read the goal: it is a path with its ends in `Seq`, and not between native numbers. The goal is `skip (len (cons x xs)) (cons x xs) ≡ nil`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "prefix-left": {
+      "source": "59e20354e98fb40d404e71363b045f3203e53f62afeba68fcfceb8d1734d68dd",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:22: TacticRefused: in `law`: `omega` does not read the goal: it is a path with its ends in `Seq`, and not between native numbers. The goal is `prefix (len (cons x xs)) (join (cons x xs) ys) ≡ cons x xs`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "skip-left": {
+      "source": "7a1bfc69cb41fa4c8cd9ab20308e43fd413b7b3af7afd4468bf5eb66d436d52b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:22: TacticRefused: in `law`: `omega` does not read the goal: it is a path with its ends in `Seq`, and not between native numbers. The goal is `skip (len (cons x xs)) (join (cons x xs) ys) ≡ ys`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "append-empty": {
+      "source": "660fede207e2dcaedd3a87df8c94efc07338798fd7a64c1d7cdf78dfb97b2b7b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:19: TacticRefused: in `law`: `omega` does not read the goal: it is a path with its ends in `Seq`, and not between native numbers. The goal is `join (cons x xs) nil ≡ cons x xs`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 53
+    },
+    "append-assoc": {
+      "source": "3cd34dfea074b30818c2b3d873b331a50c6f5cd456a30d4475453693b8e55a39",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:25: TacticRefused: in `law`: `omega` does not read the goal: it is a path with its ends in `Seq`, and not between native numbers. The goal is `join (join (cons x xs) ys) zs ≡ join (cons x xs) (join ys zs)`.\n  `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 51
+    },
+    "read-fill": {
+      "source": "dc67870e066466a23fb1b81a76006f46cccf0cbe549baf49aedcd4fa068f2c1f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:17: TacticRefused: in `law`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails, at `readAt (fill (suc i) v) (suc i) v` = 1, `v` = 0. These values may be no real counterexample: `omega` takes `readAt (fill (suc i) v) (suc i) v` for a number of its own, and may not know how it depends on `v`. It read 0 hypotheses about numbers. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 53
+    },
+    "refund": {
+      "source": "0b5efa83742f30ba66491c960cf0a78d60c35dd73c6c2d59cff8a3115a9449dd",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "reserve": {
+      "source": "def74abe4300be9d778f59f01ebe0ae6cc6a8bc811344702f08481f960574b7d",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 46
+    },
+    "batch": {
+      "source": "64781fbe3a1a7ca917f355c945a6ced45f79ea3b51fb1d04a9f0c963ad579c23",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "reverse-cost": {
+      "source": "1a5461731e81e75b7e942d77f52506b7bf0f6d2dea177ecf2796e38e1295fa73",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "budget": {
+      "source": "f47d3bdbb6db4a9db9e4da57c5153fb3e6ecfc5e09edef127541c70dc014b446",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 46
+    },
+    "quota": {
+      "source": "8d3ed2714bae4ff10dc273171cbca67946dcabea92ccaccc82b589ac625f14df",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:31: warning: nothing in this file uses `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "floor": {
+      "source": "ba98aaa0f3cca1ff8caae66b3595f7e8972e6b53b649853cdfae6cd5d5c25ae9",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "padding": {
+      "source": "f43f7fd2d51391dea40526cd3d5f55e93ac4f8ed8f8e08afe7e20c87a3b0f40e",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "headroom": {
+      "source": "3fb1064712148fe52d40951254a005a71a4db82370d8efea8195d32ad5f5fb9a",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "offset": {
+      "source": "3426b2fbeeba59c6ce041d18b5f768a1034eab1b86479243a702d65574b80b35",
+      "code": 0,
+      "status": "pass",
+      "log": "src/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 2 declaration(s) admitted, 0 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "limit": {
+      "source": "fe1bc5d4cb2b03bb2c4004ab95ad8d78a6978892d1963f235149bcbf4b116c1e",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "strict": {
+      "source": "2ac1073aee3ad8c8b41c3df202c005c56cd691ee1681e6c0d0a8b2397767292b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "discount": {
+      "source": "a872a4bcc2a5d5a101d9e6afb118ad72e024c2a5c6a4d543a0af74237da078a5",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "chunk": {
+      "source": "9aa467bbdebb839216c128ffee4cc01b7b0c78cf4c9e7cd75c0c3394e1c88c07",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "window": {
+      "source": "264239d3768a332cd4426782b66a36411fb76faf311bc571fb8914e0a3b5a5d3",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "rounding": {
+      "source": "93eb479fab13898b83f166cd4d3b6fc045b5313f26f169f1ffb202e41c67bc4e",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "retry": {
+      "source": "5b3be3fe0ecafbc396bca8d3fbf108492a1e939c354b0593ae000874f5f17a00",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "capacity": {
+      "source": "17d1e215de9cf242bbe4a3dbb748fb3a546db87bb3980df4983ea207c689d37e",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "saturate": {
+      "source": "ca0830654fdc412077ae2b756203fbb5b0a6a1075990501fc79dfbe128c79c0f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "units": {
+      "source": "a53cd4b52ea182785961d9ed00dbca57bd09801abfe65126864f1f8dc3a0266d",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:11: TacticRefused: in `example`: `omega` does not read the part `.0` of the goal: it is the data type `ℕ`. Write the record or the λ yourself, with `omega` at the parts that it reads. That part (what `p.0` proves if `p` proves the goal, a product of 5 types) is `ℕ`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 48
+    },
+    "room": {
+      "source": "d72f27019c5a41b7895f7960e56c040ef651264e5821401d9cab5f9492f71c9a",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:30: TacticRefused: in `room`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails, at `place` = 0, `size` = 0, `place * size` = 1, `half` = 1, `half * size` = 0. These values may be no real counterexample: `omega` takes `place * size` for a number of its own, and may not know how it depends on `place`. It read 1 hypothesis about numbers. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 639
+    },
+    "front": {
+      "source": "b521eeef7dc6025150532beb0a8aae4c54509b819844e2384f395de8d9fae2ef",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:23: TacticRefused: in `front`: `omega` does not read the goal: it is a path with its ends in `List ℕ`, and not between native numbers. The goal is `chunk s p (take (h * s) xs) ≡ chunk s p xs`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 647
+    },
+    "rest": {
+      "source": "051a3574f8ef53ee0da011e5d9c169374a60c08d1eeb85bc0cf918dd28eebb79",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:17: TacticRefused: in `rest`: `omega` does not read the goal: it is a path with its ends in `List ℕ`, and not between native numbers. The goal is `chunk s p (drop (h * s) xs) ≡ chunk s (h + p) xs`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 644
+    },
+    "whole": {
+      "source": "1444f90a7a8a9f5af802871810a7b1f86fe48421164be812a501522f7cf097f2",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:20: TacticRefused: in `whole`: `omega` does not read the goal: it is a path with its ends in `List ℕ`, and not between native numbers. The goal is `chunk s 0 xs ≡ xs`. `omega` proves `a ≤ b`, `a < b`, `a ≡ b` and `a ≢ b` between native numbers (`Prim.Native.Nat`), `¬ (a ≤ b)` and `¬ (a < b)`, `⊥`, what a listed rule makes of one of these (`lt→ltb : (m n : ℕ) → m < n → T (ltb m n)`), a record, a pair or a function whose every part is one of these, and a `⊎` of which a side holds\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌+◌`, `◌-◌`, `◌/◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 575
+    },
+    "lookup": {
+      "source": "65a859b2c938b9978ecf35f11a825fde33f31467678dd068ce51d1fa509ad8e9",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:23: TacticRefused: in `lookup`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails, at `get_or xs i d` = 1, `get_or (chunk s (i / s) xs) (i % s) d` = 0. These values may be no real counterexample: `omega` takes `get_or (chunk s (i / s) xs) (i % s) d` for a number of its own, and may not know how it depends on `s`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. It passed over 1 in reach that it does not read. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:39: warning: nothing in this file uses `◌+◌`, `◌-◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 562
+    }
+  },
+  "agent_ms": 14
+}

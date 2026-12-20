@@ -1,0 +1,303 @@
+{
+  "suite": "d53451978b8d568a94596ab1d0773303b326b7f74be09f3493bd7dbf9065deb0",
+  "tool": {
+    "rattle": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+    "binary": "59c8a6c8d6f46bb50d8fde8a657619f7a9a3261ffe7410c1378cd3f3de4caa56",
+    "flags": [
+      "check",
+      "--no-cache",
+      "--no-advice",
+      "-j",
+      "1",
+      "src/Lib.antt"
+    ],
+    "extensions": [
+      "nat"
+    ]
+  },
+  "previous": false,
+  "answers": {
+    "put-size": "refl",
+    "fill-size": "refl",
+    "split": "refl",
+    "prefix-full": "refl",
+    "skip-full": "refl",
+    "prefix-left": "refl",
+    "skip-left": "refl",
+    "append-empty": "refl",
+    "append-assoc": "refl",
+    "read-fill": "refl",
+    "refund": "refl",
+    "reserve": "refl",
+    "batch": "refl",
+    "reverse-cost": "refl",
+    "budget": "h",
+    "quota": "refl",
+    "floor": "refl",
+    "padding": "refl",
+    "headroom": "h",
+    "offset": "h",
+    "limit": "(0, 0, omega, omega, λ h. omega)",
+    "strict": "(0, 0, omega, omega, λ h. omega)",
+    "discount": "(0, 0, omega, omega, λ h. omega)",
+    "chunk": "(0, 0, omega, omega, λ h. omega)",
+    "window": "(0, 0, omega, omega, λ h. omega)",
+    "rounding": "(0, 0, omega, omega, λ h. omega)",
+    "retry": "(0, 0, omega, omega, λ h. omega)",
+    "capacity": "(0, 0, omega, omega, λ h. omega)",
+    "saturate": "(0, 0, omega, omega, λ h. omega)",
+    "units": "(0, 0, omega, omega, λ h. omega)",
+    "room": "refl",
+    "front": "refl",
+    "rest": "refl",
+    "whole": "refl",
+    "lookup": "refl"
+  },
+  "rows": {
+    "put-size": {
+      "source": "d8453668905e3b308b4ff86be1398e1f464bde13ee0d28f8f6280630d030123a",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:42:29: TypeMismatch: in `law`: expected type `len (put (cons x xs) (suc i) v) ≡ len (cons x xs)`, but this has type `len (put (cons x xs) (suc i) v) ≡ len (put (cons x xs) (suc i) v)`\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "fill-size": {
+      "source": "9b032a10a227bde7746f233128ddf4f2adc426db83b6f5568d54253049c48e97",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:17: TypeMismatch: expected type `len (fill (suc i) v) ≡ suc i`, but this has type `len (fill (suc i) v) ≡ len (fill (suc i) v)` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "split": {
+      "source": "8f7f93e96d3df4442f453cce1a1366bb32cc1e38d36827a194278ee8c1ff0b85",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:42:27: TypeMismatch: in `law`: as printed, the two types differ only where one has `cons x xs` (expected), right after `join (prefix (suc i) (cons x xs)) (skip (suc i) (cons x xs)) ≡`\n  and the other has `join (prefix (suc i) (cons x xs)) (skip (suc i) (cons x xs))` (found)\n  expected type `join (prefix (suc i) (cons x xs)) (skip (suc i) (cons x xs)) ≡ cons x xs`\n  but this has type `join (prefix (suc i) (cons x xs)) (skip (suc i) (cons x xs)) ≡ join (prefix (suc i) (cons x xs)) (skip (suc i) (cons x xs))`\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 53
+    },
+    "prefix-full": {
+      "source": "5561d0a6780e082cc19a7a69e602de816bbb7ee5889dcd4e74462a1d1452ea71",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:19: TypeMismatch: in `law`: as printed, the two types differ only where one has `cons x xs` (expected), right after `prefix (len (cons x xs)) (cons x xs) ≡`\n  and the other has `prefix (len (cons x xs)) (cons x xs)` (found)\n  expected type `prefix (len (cons x xs)) (cons x xs) ≡ cons x xs`, but this has type `prefix (len (cons x xs)) (cons x xs) ≡ prefix (len (cons x xs)) (cons x xs)`\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 54
+    },
+    "skip-full": {
+      "source": "ddcb46311d01e7bc4de9eb69d5894491e9589008c1e88e366d383800939c74ee",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:19: TypeMismatch: expected type `skip (len (cons x xs)) (cons x xs) ≡ nil`, but this has type `skip (len (cons x xs)) (cons x xs) ≡ skip (len (cons x xs)) (cons x xs)` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "prefix-left": {
+      "source": "f6045ffa34b2a33f863fbf2bf085c17d8568bc1261c0f55f434b7abff0f9a081",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:22: TypeMismatch: in `law`: as printed, the two types differ only where one has `cons x xs` (expected), right after `prefix (len (cons x xs)) (join (cons x xs) ys) ≡`\n  and the other has `prefix (len (cons x xs)) (join (cons x xs) ys)` (found)\n  expected type `prefix (len (cons x xs)) (join (cons x xs) ys) ≡ cons x xs`, but this has type `prefix (len (cons x xs)) (join (cons x xs) ys) ≡ prefix (len (cons x xs)) (join (cons x xs) ys)`\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "skip-left": {
+      "source": "5dab43dedf7f5ea80cabb25d36264498f3f673d6dcc9cc5bc9951543e5636d7c",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:22: TypeMismatch: in `law`: as printed, the two types differ only where one has `ys` (expected), right after `skip (len (cons x xs)) (join (cons x xs) ys) ≡`\n  and the other has `skip (len (cons x xs)) (join (cons x xs) ys)` (found)\n  expected type `skip (len (cons x xs)) (join (cons x xs) ys) ≡ ys`, but this has type `skip (len (cons x xs)) (join (cons x xs) ys) ≡ skip (len (cons x xs)) (join (cons x xs) ys)`\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 53
+    },
+    "append-empty": {
+      "source": "4a78d12de4ba181644c4876b733db7c4c9073009b9d0105864a097e3b164005c",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:19: TypeMismatch: expected type `join (cons x xs) nil ≡ cons x xs`, but this has type `join (cons x xs) nil ≡ join (cons x xs) nil` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "append-assoc": {
+      "source": "4ba140bb1a80f74cb8dcd8760f04ec202e2db939a4a8f8435de48590e09112b4",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:25: TypeMismatch: in `law`: as printed, the two types first differ where one has `cons` (expected), right after `join (join (cons x xs) ys) zs ≡ join (`, and the other has `join`\n  (found)\n  expected type `join (join (cons x xs) ys) zs ≡ join (cons x xs) (join ys zs)`, but this has type `join (join (cons x xs) ys) zs ≡ join (join (cons x xs) ys) zs`\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "read-fill": {
+      "source": "fbd2bcf92e4bec1b732d136c258d0777a0ccedb8ff07d821c4f20c2c35d4e32c",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:41:17: TypeMismatch: expected type `readAt (fill (suc i) v) (suc i) v ≡ v`, but this has type `readAt (fill (suc i) v) (suc i) v ≡ readAt (fill (suc i) v) (suc i) v` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 8 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 12 of the kernel item(s) this session admitted\n",
+      "ms": 54
+    },
+    "refund": {
+      "source": "24407ba88f5d951bba21ade9598bc3a5ba8b265abf7799f5968f4861d9c8a52b",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:11: TypeMismatch: expected type `policy x y ≡ x`, but this has type `policy x y ≡ policy x y` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 48
+    },
+    "reserve": {
+      "source": "30195e3b1f079224a710faf700330a2b52ae4e647dfdca2efd45b10191abadd5",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:13: TypeMismatch: expected type `policy x y ≡ x`, but this has type `policy x y ≡ policy x y` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 48
+    },
+    "batch": {
+      "source": "a574f867532fb766508f6da4fceebec49ece18a6406a905f1c63d914f448c068",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:11: TypeMismatch: in `law`: expected type `policy x y ≡ x + x + y`, but this has type `policy x y ≡ policy x y`\n  `omega` may prove what is wanted; `omega h` also reads a term `h`\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "reverse-cost": {
+      "source": "cd80ec1b4787a67b5beb8207696f5038f500c7b0c6aaca11ab7b6e90a024a551",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:11: TypeMismatch: expected type `policy x y ≡ x * y`, but this has type `policy x y ≡ policy x y` — `omega` may prove what is wanted; `omega h` also reads a term `h` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 48
+    },
+    "budget": {
+      "source": "f47d3e7a5b8e394ea2329059d14924c5e4e224655928e84d7acead500548024e",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:13: TypeMismatch: expected type `policy x y ≤ y`, but this has type `x + 2 ≤ y` — `omega` may prove what is wanted; `omega h` also reads a term `h` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "quota": {
+      "source": "570f27560fb5126cdd43ca78547a912e36a46332e3e6bece9d32c1f173b8f874",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:13: TypeMismatch: expected type `policy x y ≡ x`, but this has type `policy x y ≡ policy x y` (in `law`)\nsrc/Lib.antt:1:31: warning: nothing in this file uses `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 49
+    },
+    "floor": {
+      "source": "416e511e456f48b8be5aa444273a20318b88cfa60306cf489a2d5bb3f3f28091",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:13: TypeMismatch: expected type `policy x y ≡ y`, but this has type `policy x y ≡ policy x y` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 49
+    },
+    "padding": {
+      "source": "bba4dfd50c2ce89b80cf8ed21fb0f2f7a02ed15061d9920c3ddda42a4db3d31d",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:11: TypeMismatch: expected type `policy x y ≡ x + y`, but this has type `policy x y ≡ policy x y` — `omega` may prove what is wanted; `omega h` also reads a term `h` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 46
+    },
+    "headroom": {
+      "source": "a4ff7360c4cd2149ea6d929f1f74c4916759d9ce0afe52cfde1ec19549101cd1",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:13: TypeMismatch: expected type `policy x y ≤ 40`, but this has type `y ≤ 40` — `omega` may prove what is wanted; `omega h` also reads a term `h` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in none of the checks by which this session admitted an item\n",
+      "ms": 48
+    },
+    "offset": {
+      "source": "34b283c1079d9a22efe8c9af3e8f3997a9d5a9d5ecb644ab20409ec760a7929e",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:7:15: TypeMismatch: expected type `policy x y ≤ 5`, but this has type `x ≤ 5` — `omega` may prove what is wanted; `omega h` also reads a term `h` (in `law`)\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 1 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "limit": {
+      "source": "a223b9f0558a8df423ad7c89271db47f8c140bdaf1dfe3b86f43d8c96277ccdc",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "strict": {
+      "source": "298e4e2bfb3f86baf265ac027a53e6f95d9922d24c3e36430b88467763a25fc2",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:18: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `1 ≤ 0`. It read 0 hypotheses about numbers. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌*◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 2 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "discount": {
+      "source": "aa4cda5a7219e0822eeabc7bba5263c7d0a54207a8231879c8885a5fd07f2dd3",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:18: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `10 ≤ 0`. It read 0 hypotheses about numbers. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 49
+    },
+    "chunk": {
+      "source": "351aafc6d04168079dc1de6828ec6c2e27ea313e213daf5125bc00d40409558c",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:18: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `2 ≤ 0`. It read 0 hypotheses about numbers. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "window": {
+      "source": "9bb83ef1084dbfa651408dbfbd83d9a4e59098216dba0e0fe9f8cdbd7db621e8",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:25: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `0 ≡ 0 + 2`. It read 0 hypotheses about numbers. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌*◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "rounding": {
+      "source": "a8fe3cd5cf6c94eadc3a7dca0343a8c9ee0facdb5389440f88eb3b64a53f8c14",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 50
+    },
+    "retry": {
+      "source": "b8e869d314eb420cfb676df22a8a204d0941f176b6b8c2669514f729fcb31878",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 47
+    },
+    "capacity": {
+      "source": "28b213b8924df04ed2d4424968f286e1bafc7a7075951a7585b858628c34b411",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 54
+    },
+    "saturate": {
+      "source": "76fab5f897fd89e4f47528b7f333c1b303ebdf0c685b74fe55df71269a404cbc",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌*◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 52
+    },
+    "units": {
+      "source": "2b30b2eb84d670e1b744b80a744b6ad64bd52877c5025a67a60f7d01fee91e95",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:12:37: TacticRefused: in `example`: `omega`: the goal does not follow from what it read. All of that holds, and the goal fails: it has no unknown, and computes to `⊥`. It read 1 hypothesis about numbers. 1 of them has no atom in common with the goal, directly or through others, and is not absurd by itself. A fact that it needs may stand in no hypothesis: hand it over in the list, `omega h`\n  `grind` with the same list may prove it: it also splits on the premise of a hypothesis, opens more records and compares products by their factors\nsrc/Lib.antt:1:26: warning: nothing in this file uses `min`, `max`, `suc`, `zero`, `◌+◌`, `◌-◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:19: warning: nothing in this file uses `ap`, `refl`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 3 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 3 of the kernel item(s) this session admitted\n",
+      "ms": 45
+    },
+    "room": {
+      "source": "d4ce9b284de33a49e2c76ad35ebb4e3759c8683c81e2206acc228f652e04776f",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:30: TypeMismatch: in `room`: expected type `place * size + size ≤ half * size`, but this has type `◌≡◌ {?ℓ0} {A = ?0 place half size below} (?1 place half size below) (?1 place half size below)`\n  this proves an equation, and none is wanted here: `omega` may prove what is wanted; `omega h` also reads a term `h`\n  here `?0` is the implicit argument {A} of `refl` (introduced at 11:30), `?1` is the implicit argument {a} of `refl` (introduced at 11:30), `?ℓ0` is the level argument {ℓ} of `refl` (introduced at 11:30)\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`, `◌≡◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 656
+    },
+    "front": {
+      "source": "d19e7c50f5291f4dbdc6f2af357464882fd7aba1b39f1c92b2871e31f7cdfd78",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:23: TypeMismatch: in `front`: expected type `chunk s p (take (h * s) xs) ≡ chunk s p xs`, but this has type `chunk s p (take (h * s) xs) ≡ chunk s p (take (h * s) xs)`\n  `◌*◌` (of `Prim.Native.Nat`) does not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside it,\n    `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 651
+    },
+    "rest": {
+      "source": "57fb0de21dc775c540a82d86015d123963f046d252678d6fdcaba741779c9013",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:17: TypeMismatch: in `rest`: expected type `chunk s p (drop (h * s) xs) ≡ chunk s (h + p) xs`, but this has type `chunk s p (drop (h * s) xs) ≡ chunk s p (drop (h * s) xs)`\n  `◌*◌`, `◌+◌` (of `Prim.Native.Nat`) do not unfold here: write `simp unary_clauses at h` to rewrite the type of a term `h`, or `simp unary_clauses t` to rewrite the goal for `t` to prove, with `from native.Numerals use unary_clauses`. A native operation computes only at literals. That set serves `a + suc n`. For `0 + n` and `suc a + n` put `zero-add` and `suc-add` of `native.Nat` beside\n    it, `simp (unary_clauses, zero-add, suc-add) t`, or rewrite by an equation that `omega` proves\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌-◌`, `◌/◌`, `◌<◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 638
+    },
+    "whole": {
+      "source": "8c73b4a89dee745a0c4013bb515382047e1b233b7a071369c8ffc2671f4fa431",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:20: TypeMismatch: expected type `chunk s 0 xs ≡ xs`, but this has type `chunk s 0 xs ≡ chunk s 0 xs` (in `whole`)\nsrc/Lib.antt:1:29: warning: nothing in this file uses `◌%◌`, `◌+◌`, `◌-◌`, `◌/◌`, `◌<◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or`, `get_or-drop`, `get_or-take`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 578
+    },
+    "lookup": {
+      "source": "ae1ac06bbe7134f553be9a4cd1c91fe68d6bb485b5da60b70cefb94e836e67d6",
+      "code": 1,
+      "status": "refused",
+      "log": "src/Lib.antt:11:23: TypeMismatch: in `lookup`: expected type `get_or xs i d ≡ get_or (chunk s (i / s) xs) (i % s) d`, but this has type `get_or xs i d ≡ get_or xs i d`\n  `◌%◌`, `◌/◌` (of `Prim.Native.Nat`) do not unfold here: a native operation computes only at literals. Rewrite by its laws: the modules below `Prim.Native.Nat` state the clauses of the operations (`use Prim.Native.Nat.compare`, then `compare.suc-suc`; likewise `div` and `mod`; `bit_and-bitwise`, `shift_right-div` and their kin stand in `Prim.Native.Nat` itself), and the library `native`\n    proves more (`native.Nat` and the modules beside it)\nsrc/Lib.antt:1:39: warning: nothing in this file uses `◌+◌`, `◌-◌`, `◌≤◌`: take them off the `use` line\nsrc/Lib.antt:2:28: warning: nothing in this file uses `drop-drop`, `drop-take`, `get_or-drop`, `get_or-take`, `length`, `take-take`, `take_of_length-le`: take them off the `use` line\nsrc/Lib.antt:3:21: warning: nothing in this file uses `add-mul`, `div-add-mod'`, `min-eq_left`, `mod-lt`, `mul-le-mul_right`, `zero-mul`: take them off the `use` line\nsrc/Lib.antt:5:19: warning: nothing in this file uses `ap`, `sym`, `◌∙◌`: take them off the `use` line\nsrc/Lib.antt: 1 declaration(s) admitted, 1 rejected, 0 with holes; native code enabled (nat: \"native-extensions\" in the project file): it answered in the checks of 563 of the kernel item(s) this session admitted\n",
+      "ms": 572
+    }
+  }
+}
